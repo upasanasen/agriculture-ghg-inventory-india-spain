@@ -1,0 +1,977 @@
+Area,Item,Element,Year,Unit,Value,Flag
+India,Barley,Area harvested,2001,ha,777500.0,A
+India,Barley,Area harvested,2002,ha,659500.0,A
+India,Barley,Area harvested,2003,ha,701600.0,A
+India,Barley,Area harvested,2004,ha,657000.0,A
+India,Barley,Area harvested,2005,ha,616500.0,A
+India,Barley,Area harvested,2006,ha,629900.0,A
+India,Barley,Area harvested,2007,ha,646200.0,A
+India,Barley,Area harvested,2008,ha,602600.0,A
+India,Barley,Area harvested,2009,ha,705700.0,A
+India,Barley,Area harvested,2010,ha,623800.0,A
+India,Barley,Area harvested,2011,ha,705400.0,A
+India,Barley,Area harvested,2012,ha,643000.0,A
+India,Barley,Area harvested,2013,ha,695000.0,A
+India,Barley,Area harvested,2014,ha,673500.0,A
+India,Barley,Area harvested,2015,ha,707000.0,A
+India,Barley,Area harvested,2016,ha,590000.0,A
+India,Barley,Area harvested,2017,ha,656250.0,A
+India,Barley,Area harvested,2018,ha,660800.0,A
+India,Barley,Area harvested,2019,ha,575600.0,A
+India,Barley,Area harvested,2020,ha,589570.0,A
+India,Barley,Area harvested,2021,ha,592470.0,A
+India,Barley,Area harvested,2022,ha,453320.0,A
+India,Barley,Area harvested,2023,ha,628325.0,A
+India,Barley,Production,2001,t,1430600.0,A
+India,Barley,Production,2002,t,1424500.0,A
+India,Barley,Production,2003,t,1407400.0,A
+India,Barley,Production,2004,t,1297600.0,A
+India,Barley,Production,2005,t,1207100.0,A
+India,Barley,Production,2006,t,1220600.0,A
+India,Barley,Production,2007,t,1330000.0,A
+India,Barley,Production,2008,t,1200000.0,A
+India,Barley,Production,2009,t,1689100.0,A
+India,Barley,Production,2010,t,1354700.0,A
+India,Barley,Production,2011,t,1662900.0,A
+India,Barley,Production,2012,t,1620000.0,A
+India,Barley,Production,2013,t,1750000.0,A
+India,Barley,Production,2014,t,1830000.0,A
+India,Barley,Production,2015,t,1613000.0,A
+India,Barley,Production,2016,t,1440000.0,A
+India,Barley,Production,2017,t,1747450.0,A
+India,Barley,Production,2018,t,1780810.0,A
+India,Barley,Production,2019,t,1633070.0,A
+India,Barley,Production,2020,t,1721830.0,A
+India,Barley,Production,2021,t,1656340.0,A
+India,Barley,Production,2022,t,1371360.0,A
+India,Barley,Production,2023,t,1912919.44,A
+India,"Beans, dry",Area harvested,2001,ha,9767100.0,A
+India,"Beans, dry",Area harvested,2002,ha,9324700.0,A
+India,"Beans, dry",Area harvested,2003,ha,10766300.0,A
+India,"Beans, dry",Area harvested,2004,ha,10419500.0,A
+India,"Beans, dry",Area harvested,2005,ha,9566000.0,A
+India,"Beans, dry",Area harvested,2006,ha,9615400.0,A
+India,"Beans, dry",Area harvested,2007,ha,10572500.0,A
+India,"Beans, dry",Area harvested,2008,ha,9113800.0,A
+India,"Beans, dry",Area harvested,2009,ha,9395666.0,A
+India,"Beans, dry",Area harvested,2010,ha,10240275.0,A
+India,"Beans, dry",Area harvested,2011,ha,9755328.0,A
+India,"Beans, dry",Area harvested,2012,ha,8716135.0,A
+India,"Beans, dry",Area harvested,2013,ha,9021480.0,A
+India,"Beans, dry",Area harvested,2014,ha,8799189.0,A
+India,"Beans, dry",Area harvested,2015,ha,10210401.0,A
+India,"Beans, dry",Area harvested,2016,ha,12045276.0,A
+India,"Beans, dry",Area harvested,2017,ha,12432165.0,A
+India,"Beans, dry",Area harvested,2018,ha,13225137.0,A
+India,"Beans, dry",Area harvested,2019,ha,11812814.0,A
+India,"Beans, dry",Area harvested,2020,ha,11559011.0,A
+India,"Beans, dry",Area harvested,2021,ha,12469911.0,A
+India,"Beans, dry",Area harvested,2022,ha,11725112.0,A
+India,"Beans, dry",Area harvested,2023,ha,11354281.0,A
+India,"Beans, dry",Production,2001,t,4435000.0,A
+India,"Beans, dry",Production,2002,t,4047700.0,A
+India,"Beans, dry",Production,2003,t,5672300.0,A
+India,"Beans, dry",Production,2004,t,4355600.0,A
+India,"Beans, dry",Production,2005,t,4075400.0,A
+India,"Beans, dry",Production,2006,t,4454720.0,A
+India,"Beans, dry",Production,2007,t,5482500.0,A
+India,"Beans, dry",Production,2008,t,4218777.43,A
+India,"Beans, dry",Production,2009,t,3596420.0,A
+India,"Beans, dry",Production,2010,t,6209347.27,A
+India,"Beans, dry",Production,2011,t,5360099.17,A
+India,"Beans, dry",Production,2012,t,5163550.92,A
+India,"Beans, dry",Production,2013,t,5283381.99,A
+India,"Beans, dry",Production,2014,t,5641486.0,A
+India,"Beans, dry",Production,2015,t,6023531.63,A
+India,"Beans, dry",Production,2016,t,7468601.53,A
+India,"Beans, dry",Production,2017,t,7961142.08,A
+India,"Beans, dry",Production,2018,t,7885365.98,A
+India,"Beans, dry",Production,2019,t,6847843.72,A
+India,"Beans, dry",Production,2020,t,7225166.79,A
+India,"Beans, dry",Production,2021,t,7454701.48,A
+India,"Beans, dry",Production,2022,t,8564105.78,A
+India,"Beans, dry",Production,2023,t,8168142.7,A
+India,Maize (corn),Area harvested,2001,ha,6558000.0,A
+India,Maize (corn),Area harvested,2002,ha,6623800.0,A
+India,Maize (corn),Area harvested,2003,ha,7249200.0,A
+India,Maize (corn),Area harvested,2004,ha,7347500.0,A
+India,Maize (corn),Area harvested,2005,ha,7594100.0,A
+India,Maize (corn),Area harvested,2006,ha,7790800.0,A
+India,Maize (corn),Area harvested,2007,ha,8052300.0,A
+India,Maize (corn),Area harvested,2008,ha,7893300.0,A
+India,Maize (corn),Area harvested,2009,ha,8342492.0,A
+India,Maize (corn),Area harvested,2010,ha,8480267.0,A
+India,Maize (corn),Area harvested,2011,ha,8652320.0,A
+India,Maize (corn),Area harvested,2012,ha,8615188.0,A
+India,Maize (corn),Area harvested,2013,ha,8767898.0,A
+India,Maize (corn),Area harvested,2014,ha,9319980.0,A
+India,Maize (corn),Area harvested,2015,ha,8801813.0,A
+India,Maize (corn),Area harvested,2016,ha,9467938.0,A
+India,Maize (corn),Area harvested,2017,ha,9225196.0,A
+India,Maize (corn),Area harvested,2018,ha,9276951.0,A
+India,Maize (corn),Area harvested,2019,ha,9249478.0,A
+India,Maize (corn),Area harvested,2020,ha,9771598.0,A
+India,Maize (corn),Area harvested,2021,ha,9921097.0,A
+India,Maize (corn),Area harvested,2022,ha,10226318.0,A
+India,Maize (corn),Area harvested,2023,ha,11019656.0,A
+India,Maize (corn),Production,2001,t,13071900.0,A
+India,Maize (corn),Production,2002,t,11184300.0,A
+India,Maize (corn),Production,2003,t,14613700.0,A
+India,Maize (corn),Production,2004,t,13726300.0,A
+India,Maize (corn),Production,2005,t,14851500.0,A
+India,Maize (corn),Production,2006,t,14110300.0,A
+India,Maize (corn),Production,2007,t,18647400.0,A
+India,Maize (corn),Production,2008,t,17969200.0,A
+India,Maize (corn),Production,2009,t,17904191.0,A
+India,Maize (corn),Production,2010,t,21063550.6,A
+India,Maize (corn),Production,2011,t,21574657.4,A
+India,Maize (corn),Production,2012,t,21477569.0,A
+India,Maize (corn),Production,2013,t,23198940.44,A
+India,Maize (corn),Production,2014,t,24127852.08,A
+India,Maize (corn),Production,2015,t,23212166.9,A
+India,Maize (corn),Production,2016,t,25433487.4,A
+India,Maize (corn),Production,2017,t,27099085.11,A
+India,Maize (corn),Production,2018,t,28048097.7,A
+India,Maize (corn),Production,2019,t,27730830.78,A
+India,Maize (corn),Production,2020,t,30891725.28,A
+India,Maize (corn),Production,2021,t,32772407.24,A
+India,Maize (corn),Production,2022,t,34722657.26,A
+India,Maize (corn),Production,2023,t,36656692.78,A
+India,Millet,Area harvested,2001,ha,12478300.0,A
+India,Millet,Area harvested,2002,ha,10317300.0,A
+India,Millet,Area harvested,2003,ha,13447400.0,A
+India,Millet,Area harvested,2004,ha,11918900.0,A
+India,Millet,Area harvested,2005,ha,12184600.0,A
+India,Millet,Area harvested,2006,ha,11681200.0,A
+India,Millet,Area harvested,2007,ha,11970600.0,A
+India,Millet,Area harvested,2008,ha,11066300.0,A
+India,Millet,Area harvested,2009,ha,11007792.0,A
+India,Millet,Area harvested,2010,ha,11482354.0,A
+India,Millet,Area harvested,2011,ha,10805223.0,A
+India,Millet,Area harvested,2012,ha,9567895.0,A
+India,Millet,Area harvested,2013,ha,9686646.0,A
+India,Millet,Area harvested,2014,ha,9115600.0,A
+India,Millet,Area harvested,2015,ha,8916754.0,A
+India,Millet,Area harvested,2016,ha,9093724.0,A
+India,Millet,Area harvested,2017,ha,9221160.0,A
+India,Millet,Area harvested,2018,ha,8449723.0,A
+India,Millet,Area harvested,2019,ha,9005493.0,A
+India,Millet,Area harvested,2020,ha,9255542.0,A
+India,Millet,Area harvested,2021,ha,8488147.0,A
+India,Millet,Area harvested,2022,ha,8763589.0,A
+India,Millet,Area harvested,2023,ha,9060986.0,A
+India,Millet,Production,2001,t,11237700.0,A
+India,Millet,Production,2002,t,6511500.0,A
+India,Millet,Production,2003,t,14542200.0,A
+India,Millet,Production,2004,t,10888720.0,A
+India,Millet,Production,2005,t,10448400.0,A
+India,Millet,Production,2006,t,10375400.0,A
+India,Millet,Production,2007,t,12508300.0,A
+India,Millet,Production,2008,t,11412000.0,A
+India,Millet,Production,2009,t,8815796.0,A
+India,Millet,Production,2010,t,12693410.4,A
+India,Millet,Production,2011,t,12656823.46,A
+India,Millet,Production,2012,t,11529157.59,A
+India,Millet,Production,2013,t,11662927.1,A
+India,Millet,Production,2014,t,11631000.0,A
+India,Millet,Production,2015,t,10279447.33,A
+India,Millet,Production,2016,t,11556916.27,A
+India,Millet,Production,2017,t,11633068.43,A
+India,Millet,Production,2018,t,10235828.75,A
+India,Millet,Production,2019,t,12488468.03,A
+India,Millet,Production,2020,t,13208479.58,A
+India,Millet,Production,2021,t,11849184.52,A
+India,Millet,Production,2022,t,12424565.34,A
+India,Millet,Production,2023,t,12864089.9,A
+India,Potatoes,Area harvested,2001,ha,1211300.0,A
+India,Potatoes,Area harvested,2002,ha,1259500.0,A
+India,Potatoes,Area harvested,2003,ha,1337200.0,A
+India,Potatoes,Area harvested,2004,ha,1484700.0,A
+India,Potatoes,Area harvested,2005,ha,1523900.0,A
+India,Potatoes,Area harvested,2006,ha,1569200.0,A
+India,Potatoes,Area harvested,2007,ha,1742800.0,A
+India,Potatoes,Area harvested,2008,ha,1796000.0,A
+India,Potatoes,Area harvested,2009,ha,1828300.0,A
+India,Potatoes,Area harvested,2010,ha,1835300.0,A
+India,Potatoes,Area harvested,2011,ha,1863200.0,A
+India,Potatoes,Area harvested,2012,ha,1907000.0,A
+India,Potatoes,Area harvested,2013,ha,1992200.0,A
+India,Potatoes,Area harvested,2014,ha,2024000.0,A
+India,Potatoes,Area harvested,2015,ha,2076000.0,A
+India,Potatoes,Area harvested,2016,ha,2117000.0,A
+India,Potatoes,Area harvested,2017,ha,2179000.0,A
+India,Potatoes,Area harvested,2018,ha,2142000.0,A
+India,Potatoes,Area harvested,2019,ha,2173000.0,A
+India,Potatoes,Area harvested,2020,ha,2051000.0,A
+India,Potatoes,Area harvested,2021,ha,2248000.0,A
+India,Potatoes,Area harvested,2022,ha,2226000.0,A
+India,Potatoes,Area harvested,2023,ha,2332000.0,A
+India,Potatoes,Production,2001,t,22242700.0,A
+India,Potatoes,Production,2002,t,24456100.0,A
+India,Potatoes,Production,2003,t,23161400.0,A
+India,Potatoes,Production,2004,t,27925800.0,A
+India,Potatoes,Production,2005,t,28787700.0,A
+India,Potatoes,Production,2006,t,29174600.0,A
+India,Potatoes,Production,2007,t,28599600.0,A
+India,Potatoes,Production,2008,t,34658000.0,A
+India,Potatoes,Production,2009,t,34390900.0,A
+India,Potatoes,Production,2010,t,36577300.0,A
+India,Potatoes,Production,2011,t,42339400.0,A
+India,Potatoes,Production,2012,t,41483000.0,A
+India,Potatoes,Production,2013,t,45343600.0,A
+India,Potatoes,Production,2014,t,46395000.0,A
+India,Potatoes,Production,2015,t,48009000.0,A
+India,Potatoes,Production,2016,t,43417000.0,A
+India,Potatoes,Production,2017,t,48605000.0,A
+India,Potatoes,Production,2018,t,51310000.0,A
+India,Potatoes,Production,2019,t,50190000.0,A
+India,Potatoes,Production,2020,t,48562000.0,A
+India,Potatoes,Production,2021,t,54230000.0,A
+India,Potatoes,Production,2022,t,56176000.0,A
+India,Potatoes,Production,2023,t,60142000.0,A
+India,Rice,Area harvested,2001,ha,44628800.0,A
+India,Rice,Area harvested,2002,ha,42321800.0,A
+India,Rice,Area harvested,2003,ha,42369400.0,A
+India,Rice,Area harvested,2004,ha,41726000.0,A
+India,Rice,Area harvested,2005,ha,42877900.0,A
+India,Rice,Area harvested,2006,ha,43925800.0,A
+India,Rice,Area harvested,2007,ha,43684700.0,A
+India,Rice,Area harvested,2008,ha,45252100.0,A
+India,Rice,Area harvested,2009,ha,42329720.0,A
+India,Rice,Area harvested,2010,ha,42333987.0,A
+India,Rice,Area harvested,2011,ha,44967537.0,A
+India,Rice,Area harvested,2012,ha,42797306.0,A
+India,Rice,Area harvested,2013,ha,43288849.0,A
+India,Rice,Area harvested,2014,ha,44515890.0,A
+India,Rice,Area harvested,2015,ha,43938012.0,A
+India,Rice,Area harvested,2016,ha,43688499.0,A
+India,Rice,Area harvested,2017,ha,43496848.0,A
+India,Rice,Area harvested,2018,ha,44389153.0,A
+India,Rice,Area harvested,2019,ha,43205052.0,A
+India,Rice,Area harvested,2020,ha,45007310.0,A
+India,Rice,Area harvested,2021,ha,46449121.0,A
+India,Rice,Area harvested,2022,ha,45643151.0,A
+India,Rice,Area harvested,2023,ha,48163285.0,A
+India,Rice,Production,2001,t,139080000.0,A
+India,Rice,Production,2002,t,113851950.0,A
+India,Rice,Production,2003,t,131033400.0,A
+India,Rice,Production,2004,t,123206250.0,A
+India,Rice,Production,2005,t,133760400.0,A
+India,Rice,Production,2006,t,140538450.0,A
+India,Rice,Production,2007,t,143831100.0,A
+India,Rice,Production,2008,t,148412100.0,A
+India,Rice,Production,2009,t,135206915.0,A
+India,Rice,Production,2010,t,140674810.06,A
+India,Rice,Production,2011,t,162151286.59,A
+India,Rice,Production,2012,t,157382919.56,A
+India,Rice,Production,2013,t,156554654.9,A
+India,Rice,Production,2014,t,159810501.3,A
+India,Rice,Production,2015,t,158254967.78,A
+India,Rice,Production,2016,t,163947351.09,A
+India,Rice,Production,2017,t,165796205.79,A
+India,Rice,Production,2018,t,176493653.91,A
+India,Rice,Production,2019,t,175071504.27,A
+India,Rice,Production,2020,t,182702924.12,A
+India,Rice,Production,2021,t,195241449.38,A
+India,Rice,Production,2022,t,193473289.35,A
+India,Rice,Production,2023,t,207753551.26,A
+India,Sorghum,Area harvested,2001,ha,9466200.0,A
+India,Sorghum,Area harvested,2002,ha,9565800.0,A
+India,Sorghum,Area harvested,2003,ha,9518900.0,A
+India,Sorghum,Area harvested,2004,ha,8966700.0,A
+India,Sorghum,Area harvested,2005,ha,8757000.0,A
+India,Sorghum,Area harvested,2006,ha,8642200.0,A
+India,Sorghum,Area harvested,2007,ha,8234000.0,A
+India,Sorghum,Area harvested,2008,ha,7156900.0,A
+India,Sorghum,Area harvested,2009,ha,7877355.0,A
+India,Sorghum,Area harvested,2010,ha,7620438.0,A
+India,Sorghum,Area harvested,2011,ha,6929541.0,A
+India,Sorghum,Area harvested,2012,ha,6051300.0,A
+India,Sorghum,Area harvested,2013,ha,6065840.0,A
+India,Sorghum,Area harvested,2014,ha,5784493.0,A
+India,Sorghum,Area harvested,2015,ha,6031678.0,A
+India,Sorghum,Area harvested,2016,ha,5998351.0,A
+India,Sorghum,Area harvested,2017,ha,5624910.0,A
+India,Sorghum,Area harvested,2018,ha,4719274.0,A
+India,Sorghum,Area harvested,2019,ha,4093763.0,A
+India,Sorghum,Area harvested,2020,ha,4710840.0,A
+India,Sorghum,Area harvested,2021,ha,4201975.0,A
+India,Sorghum,Area harvested,2022,ha,3716443.0,A
+India,Sorghum,Area harvested,2023,ha,3442140.0,A
+India,Sorghum,Production,2001,t,7196700.0,A
+India,Sorghum,Production,2002,t,7550900.0,A
+India,Sorghum,Production,2003,t,7633300.0,A
+India,Sorghum,Production,2004,t,5882100.0,A
+India,Sorghum,Production,2005,t,7271500.0,A
+India,Sorghum,Production,2006,t,7264800.0,A
+India,Sorghum,Production,2007,t,7558900.0,A
+India,Sorghum,Production,2008,t,6862900.0,A
+India,Sorghum,Production,2009,t,6956933.0,A
+India,Sorghum,Production,2010,t,7374117.0,A
+India,Sorghum,Production,2011,t,6857018.0,A
+India,Sorghum,Production,2012,t,5526480.0,A
+India,Sorghum,Production,2013,t,4833696.0,A
+India,Sorghum,Production,2014,t,5449510.0,A
+India,Sorghum,Production,2015,t,4961340.0,A
+India,Sorghum,Production,2016,t,4386084.2,A
+India,Sorghum,Production,2017,t,4877351.18,A
+India,Sorghum,Production,2018,t,4264621.52,A
+India,Sorghum,Production,2019,t,3437334.88,A
+India,Sorghum,Production,2020,t,5061470.76,A
+India,Sorghum,Production,2021,t,4423927.4,A
+India,Sorghum,Production,2022,t,4032110.5,A
+India,Sorghum,Production,2023,t,3842998.2,A
+India,Soya beans,Area harvested,2001,ha,6343100.0,A
+India,Soya beans,Area harvested,2002,ha,6105500.0,A
+India,Soya beans,Area harvested,2003,ha,6554700.0,A
+India,Soya beans,Area harvested,2004,ha,7571200.0,A
+India,Soya beans,Area harvested,2005,ha,7707500.0,A
+India,Soya beans,Area harvested,2006,ha,8328700.0,A
+India,Soya beans,Area harvested,2007,ha,8881700.0,A
+India,Soya beans,Area harvested,2008,ha,9510800.0,A
+India,Soya beans,Area harvested,2009,ha,9734658.0,A
+India,Soya beans,Area harvested,2010,ha,9601036.0,A
+India,Soya beans,Area harvested,2011,ha,10109092.0,A
+India,Soya beans,Area harvested,2012,ha,10840733.0,A
+India,Soya beans,Area harvested,2013,ha,11716408.0,A
+India,Soya beans,Area harvested,2014,ha,10910830.0,A
+India,Soya beans,Area harvested,2015,ha,11604541.0,A
+India,Soya beans,Area harvested,2016,ha,11183401.0,A
+India,Soya beans,Area harvested,2017,ha,10328825.0,A
+India,Soya beans,Area harvested,2018,ha,11131257.0,A
+India,Soya beans,Area harvested,2019,ha,12192707.0,A
+India,Soya beans,Area harvested,2020,ha,12918278.0,A
+India,Soya beans,Area harvested,2021,ha,12146576.0,A
+India,Soya beans,Area harvested,2022,ha,13084089.0,A
+India,Soya beans,Area harvested,2023,ha,13254897.0,A
+India,Soya beans,Production,2001,t,5962700.0,A
+India,Soya beans,Production,2002,t,4654700.0,A
+India,Soya beans,Production,2003,t,7818900.0,A
+India,Soya beans,Production,2004,t,6876300.0,A
+India,Soya beans,Production,2005,t,8273500.0,A
+India,Soya beans,Production,2006,t,8850800.0,A
+India,Soya beans,Production,2007,t,10968200.0,A
+India,Soya beans,Production,2008,t,9905430.0,A
+India,Soya beans,Production,2009,t,9964477.0,A
+India,Soya beans,Production,2010,t,12733697.0,A
+India,Soya beans,Production,2011,t,12213513.0,A
+India,Soya beans,Production,2012,t,14666448.0,A
+India,Soya beans,Production,2013,t,11860818.02,A
+India,Soya beans,Production,2014,t,10373800.0,A
+India,Soya beans,Production,2015,t,8569794.62,A
+India,Soya beans,Production,2016,t,13158730.0,A
+India,Soya beans,Production,2017,t,10932972.36,A
+India,Soya beans,Production,2018,t,13267518.8,A
+India,Soya beans,Production,2019,t,11225853.4,A
+India,Soya beans,Production,2020,t,12610296.12,A
+India,Soya beans,Production,2021,t,12986722.0,A
+India,Soya beans,Production,2022,t,14984927.37,A
+India,Soya beans,Production,2023,t,13061988.83,A
+India,Sugar cane,Area harvested,2001,ha,4315700.0,A
+India,Sugar cane,Area harvested,2002,ha,4411600.0,A
+India,Sugar cane,Area harvested,2003,ha,4520300.0,A
+India,Sugar cane,Area harvested,2004,ha,3938400.0,A
+India,Sugar cane,Area harvested,2005,ha,3661500.0,A
+India,Sugar cane,Area harvested,2006,ha,4201100.0,A
+India,Sugar cane,Area harvested,2007,ha,5150000.0,A
+India,Sugar cane,Area harvested,2008,ha,5055200.0,A
+India,Sugar cane,Area harvested,2009,ha,4415400.0,A
+India,Sugar cane,Area harvested,2010,ha,4174600.0,A
+India,Sugar cane,Area harvested,2011,ha,4944390.0,A
+India,Sugar cane,Area harvested,2012,ha,5040000.0,A
+India,Sugar cane,Area harvested,2013,ha,5000000.0,A
+India,Sugar cane,Area harvested,2014,ha,4990000.0,A
+India,Sugar cane,Area harvested,2015,ha,5070000.0,A
+India,Sugar cane,Area harvested,2016,ha,4950000.0,A
+India,Sugar cane,Area harvested,2017,ha,4435690.0,A
+India,Sugar cane,Area harvested,2018,ha,4737060.0,A
+India,Sugar cane,Area harvested,2019,ha,5061090.0,A
+India,Sugar cane,Area harvested,2020,ha,4602680.0,A
+India,Sugar cane,Area harvested,2021,ha,4851230.0,A
+India,Sugar cane,Area harvested,2022,ha,5175410.0,A
+India,Sugar cane,Area harvested,2023,ha,5885317.0,A
+India,Sugar cane,Production,2001,t,295956000.0,A
+India,Sugar cane,Production,2002,t,297207808.0,A
+India,Sugar cane,Production,2003,t,287383200.0,A
+India,Sugar cane,Production,2004,t,233861792.0,A
+India,Sugar cane,Production,2005,t,237088400.0,A
+India,Sugar cane,Production,2006,t,281171808.0,A
+India,Sugar cane,Production,2007,t,355519712.0,A
+India,Sugar cane,Production,2008,t,348187904.0,A
+India,Sugar cane,Production,2009,t,285029312.0,A
+India,Sugar cane,Production,2010,t,292301600.0,A
+India,Sugar cane,Production,2011,t,342382016.0,A
+India,Sugar cane,Production,2012,t,361036992.0,A
+India,Sugar cane,Production,2013,t,341200000.0,A
+India,Sugar cane,Production,2014,t,352142000.0,A
+India,Sugar cane,Production,2015,t,362333000.0,A
+India,Sugar cane,Production,2016,t,348448000.0,A
+India,Sugar cane,Production,2017,t,306069000.0,A
+India,Sugar cane,Production,2018,t,379904850.0,A
+India,Sugar cane,Production,2019,t,405416180.0,A
+India,Sugar cane,Production,2020,t,370500300.0,A
+India,Sugar cane,Production,2021,t,405398710.0,A
+India,Sugar cane,Production,2022,t,439424890.0,A
+India,Sugar cane,Production,2023,t,490533351.06,A
+India,Wheat,Area harvested,2001,ha,25730600.0,A
+India,Wheat,Area harvested,2002,ha,26344700.0,A
+India,Wheat,Area harvested,2003,ha,25195700.0,A
+India,Wheat,Area harvested,2004,ha,26594700.0,A
+India,Wheat,Area harvested,2005,ha,26382900.0,A
+India,Wheat,Area harvested,2006,ha,26483600.0,A
+India,Wheat,Area harvested,2007,ha,27994500.0,A
+India,Wheat,Area harvested,2008,ha,28038600.0,A
+India,Wheat,Area harvested,2009,ha,27752400.0,A
+India,Wheat,Area harvested,2010,ha,28457400.0,A
+India,Wheat,Area harvested,2011,ha,29068600.0,A
+India,Wheat,Area harvested,2012,ha,29860000.0,A
+India,Wheat,Area harvested,2013,ha,29650000.0,A
+India,Wheat,Area harvested,2014,ha,30470000.0,A
+India,Wheat,Area harvested,2015,ha,31470000.0,A
+India,Wheat,Area harvested,2016,ha,30420000.0,A
+India,Wheat,Area harvested,2017,ha,30785230.0,A
+India,Wheat,Area harvested,2018,ha,29650590.0,A
+India,Wheat,Area harvested,2019,ha,29318780.0,A
+India,Wheat,Area harvested,2020,ha,31357020.0,A
+India,Wheat,Area harvested,2021,ha,31125160.0,A
+India,Wheat,Area harvested,2022,ha,30458530.0,A
+India,Wheat,Area harvested,2023,ha,31400716.0,A
+India,Wheat,Production,2001,t,69680896.0,A
+India,Wheat,Production,2002,t,72766304.0,A
+India,Wheat,Production,2003,t,65760800.0,A
+India,Wheat,Production,2004,t,72156200.0,A
+India,Wheat,Production,2005,t,68636896.0,A
+India,Wheat,Production,2006,t,69354496.0,A
+India,Wheat,Production,2007,t,75806704.0,A
+India,Wheat,Production,2008,t,78570200.0,A
+India,Wheat,Production,2009,t,80679400.0,A
+India,Wheat,Production,2010,t,80803600.0,A
+India,Wheat,Production,2011,t,86874000.0,A
+India,Wheat,Production,2012,t,94880000.0,A
+India,Wheat,Production,2013,t,93510000.0,A
+India,Wheat,Production,2014,t,95850000.0,A
+India,Wheat,Production,2015,t,86530000.0,A
+India,Wheat,Production,2016,t,92290000.0,A
+India,Wheat,Production,2017,t,98510220.0,A
+India,Wheat,Production,2018,t,99869520.0,A
+India,Wheat,Production,2019,t,103596230.0,A
+India,Wheat,Production,2020,t,107860510.0,A
+India,Wheat,Production,2021,t,109586500.0,A
+India,Wheat,Production,2022,t,107742070.0,A
+India,Wheat,Production,2023,t,110553675.31,A
+Spain,Barley,Area harvested,2001,ha,2992088.0,A
+Spain,Barley,Area harvested,2002,ha,3101524.0,A
+Spain,Barley,Area harvested,2003,ha,3170400.0,A
+Spain,Barley,Area harvested,2004,ha,3178755.0,A
+Spain,Barley,Area harvested,2005,ha,3156123.0,A
+Spain,Barley,Area harvested,2006,ha,3197365.0,A
+Spain,Barley,Area harvested,2007,ha,3228357.0,A
+Spain,Barley,Area harvested,2008,ha,3462400.0,A
+Spain,Barley,Area harvested,2009,ha,3024726.0,A
+Spain,Barley,Area harvested,2010,ha,2885612.0,A
+Spain,Barley,Area harvested,2011,ha,2700679.0,A
+Spain,Barley,Area harvested,2012,ha,2691100.0,A
+Spain,Barley,Area harvested,2013,ha,2784300.0,A
+Spain,Barley,Area harvested,2014,ha,2792110.0,A
+Spain,Barley,Area harvested,2015,ha,2598896.0,A
+Spain,Barley,Area harvested,2016,ha,2563195.0,A
+Spain,Barley,Area harvested,2017,ha,2597527.0,A
+Spain,Barley,Area harvested,2018,ha,2569460.0,A
+Spain,Barley,Area harvested,2019,ha,2693510.0,A
+Spain,Barley,Area harvested,2020,ha,2749040.0,A
+Spain,Barley,Area harvested,2021,ha,2514560.0,A
+Spain,Barley,Area harvested,2022,ha,2398000.0,A
+Spain,Barley,Area harvested,2023,ha,2342260.0,A
+Spain,Barley,Production,2001,t,6249139.0,A
+Spain,Barley,Production,2002,t,8362328.0,A
+Spain,Barley,Production,2003,t,8698400.0,A
+Spain,Barley,Production,2004,t,10639817.0,A
+Spain,Barley,Production,2005,t,4626059.0,A
+Spain,Barley,Production,2006,t,8136389.0,A
+Spain,Barley,Production,2007,t,11945319.0,A
+Spain,Barley,Production,2008,t,11261100.0,A
+Spain,Barley,Production,2009,t,7295934.0,A
+Spain,Barley,Production,2010,t,8154392.0,A
+Spain,Barley,Production,2011,t,8287073.0,A
+Spain,Barley,Production,2012,t,5956300.0,A
+Spain,Barley,Production,2013,t,10005000.0,A
+Spain,Barley,Production,2014,t,6983109.0,A
+Spain,Barley,Production,2015,t,6705106.0,A
+Spain,Barley,Production,2016,t,9176159.0,A
+Spain,Barley,Production,2017,t,5785944.0,A
+Spain,Barley,Production,2018,t,9554160.0,A
+Spain,Barley,Production,2019,t,7744150.0,A
+Spain,Barley,Production,2020,t,11465350.0,A
+Spain,Barley,Production,2021,t,9275920.0,A
+Spain,Barley,Production,2022,t,7029720.0,A
+Spain,Barley,Production,2023,t,3757570.0,A
+Spain,"Beans, dry",Area harvested,2001,ha,12682.0,A
+Spain,"Beans, dry",Area harvested,2002,ha,10914.0,A
+Spain,"Beans, dry",Area harvested,2003,ha,11661.0,A
+Spain,"Beans, dry",Area harvested,2004,ha,11798.0,A
+Spain,"Beans, dry",Area harvested,2005,ha,10614.0,A
+Spain,"Beans, dry",Area harvested,2006,ha,9206.0,A
+Spain,"Beans, dry",Area harvested,2007,ha,8507.0,A
+Spain,"Beans, dry",Area harvested,2008,ha,6900.0,A
+Spain,"Beans, dry",Area harvested,2009,ha,7982.0,A
+Spain,"Beans, dry",Area harvested,2010,ha,7130.0,A
+Spain,"Beans, dry",Area harvested,2011,ha,6989.0,A
+Spain,"Beans, dry",Area harvested,2012,ha,6554.0,A
+Spain,"Beans, dry",Area harvested,2013,ha,6500.0,A
+Spain,"Beans, dry",Area harvested,2014,ha,7100.0,X
+Spain,"Beans, dry",Area harvested,2015,ha,8802.0,A
+Spain,"Beans, dry",Area harvested,2016,ha,9355.0,A
+Spain,"Beans, dry",Area harvested,2017,ha,10310.0,A
+Spain,"Beans, dry",Production,2001,t,15420.0,A
+Spain,"Beans, dry",Production,2002,t,13106.0,A
+Spain,"Beans, dry",Production,2003,t,14823.0,A
+Spain,"Beans, dry",Production,2004,t,15888.0,A
+Spain,"Beans, dry",Production,2005,t,14815.0,A
+Spain,"Beans, dry",Production,2006,t,13983.0,A
+Spain,"Beans, dry",Production,2007,t,11085.0,A
+Spain,"Beans, dry",Production,2008,t,10400.0,A
+Spain,"Beans, dry",Production,2009,t,13175.0,A
+Spain,"Beans, dry",Production,2010,t,12226.0,A
+Spain,"Beans, dry",Production,2011,t,11701.0,A
+Spain,"Beans, dry",Production,2012,t,9971.0,A
+Spain,"Beans, dry",Production,2013,t,10200.0,A
+Spain,"Beans, dry",Production,2014,t,15500.0,X
+Spain,"Beans, dry",Production,2015,t,17125.0,A
+Spain,"Beans, dry",Production,2016,t,17761.0,A
+Spain,"Beans, dry",Production,2017,t,19675.0,A
+Spain,Maize (corn),Area harvested,2001,ha,512500.0,A
+Spain,Maize (corn),Area harvested,2002,ha,465134.0,A
+Spain,Maize (corn),Area harvested,2003,ha,479900.0,A
+Spain,Maize (corn),Area harvested,2004,ha,479801.0,A
+Spain,Maize (corn),Area harvested,2005,ha,414298.0,A
+Spain,Maize (corn),Area harvested,2006,ha,344400.0,A
+Spain,Maize (corn),Area harvested,2007,ha,360998.0,A
+Spain,Maize (corn),Area harvested,2008,ha,366300.0,A
+Spain,Maize (corn),Area harvested,2009,ha,348949.0,A
+Spain,Maize (corn),Area harvested,2010,ha,314990.0,A
+Spain,Maize (corn),Area harvested,2011,ha,369264.0,A
+Spain,Maize (corn),Area harvested,2012,ha,390433.0,A
+Spain,Maize (corn),Area harvested,2013,ha,442300.0,A
+Spain,Maize (corn),Area harvested,2014,ha,418545.0,A
+Spain,Maize (corn),Area harvested,2015,ha,398257.0,A
+Spain,Maize (corn),Area harvested,2016,ha,359275.0,A
+Spain,Maize (corn),Area harvested,2017,ha,333628.0,A
+Spain,Maize (corn),Area harvested,2018,ha,322370.0,A
+Spain,Maize (corn),Area harvested,2019,ha,356830.0,A
+Spain,Maize (corn),Area harvested,2020,ha,343780.0,A
+Spain,Maize (corn),Area harvested,2021,ha,358270.0,A
+Spain,Maize (corn),Area harvested,2022,ha,314290.0,A
+Spain,Maize (corn),Area harvested,2023,ha,239900.0,A
+Spain,Maize (corn),Production,2001,t,4981901.0,A
+Spain,Maize (corn),Production,2002,t,4425373.0,A
+Spain,Maize (corn),Production,2003,t,4338700.0,A
+Spain,Maize (corn),Production,2004,t,4831147.0,A
+Spain,Maize (corn),Production,2005,t,3981370.0,A
+Spain,Maize (corn),Production,2006,t,3355722.0,A
+Spain,Maize (corn),Production,2007,t,3610937.0,A
+Spain,Maize (corn),Production,2008,t,3628600.0,A
+Spain,Maize (corn),Production,2009,t,3515617.0,A
+Spain,Maize (corn),Production,2010,t,3324821.0,A
+Spain,Maize (corn),Production,2011,t,4199927.0,A
+Spain,Maize (corn),Production,2012,t,4262116.0,A
+Spain,Maize (corn),Production,2013,t,4885000.0,A
+Spain,Maize (corn),Production,2014,t,4776190.0,A
+Spain,Maize (corn),Production,2015,t,4564416.0,A
+Spain,Maize (corn),Production,2016,t,4069508.0,A
+Spain,Maize (corn),Production,2017,t,3775645.0,A
+Spain,Maize (corn),Production,2018,t,3842520.0,A
+Spain,Maize (corn),Production,2019,t,4184460.0,A
+Spain,Maize (corn),Production,2020,t,4214100.0,A
+Spain,Maize (corn),Production,2021,t,4597660.0,A
+Spain,Maize (corn),Production,2022,t,3590260.0,A
+Spain,Maize (corn),Production,2023,t,2835360.0,A
+Spain,Millet,Area harvested,2001,ha,335.0,A
+Spain,Millet,Area harvested,2002,ha,1206.0,A
+Spain,Millet,Area harvested,2003,ha,1206.0,A
+Spain,Millet,Area harvested,2004,ha,393.0,A
+Spain,Millet,Area harvested,2005,ha,369.0,A
+Spain,Millet,Area harvested,2006,ha,367.0,A
+Spain,Millet,Area harvested,2007,ha,247.0,A
+Spain,Millet,Area harvested,2008,ha,300.0,E
+Spain,Millet,Area harvested,2009,ha,562.0,A
+Spain,Millet,Area harvested,2010,ha,534.0,A
+Spain,Millet,Area harvested,2011,ha,455.0,A
+Spain,Millet,Area harvested,2012,ha,527.0,A
+Spain,Millet,Area harvested,2013,ha,276.0,A
+Spain,Millet,Area harvested,2014,ha,327.0,E
+Spain,Millet,Area harvested,2015,ha,350.0,E
+Spain,Millet,Area harvested,2016,ha,532.0,A
+Spain,Millet,Area harvested,2017,ha,668.0,A
+Spain,Millet,Production,2001,t,816.0,A
+Spain,Millet,Production,2002,t,3011.0,A
+Spain,Millet,Production,2003,t,3011.0,A
+Spain,Millet,Production,2004,t,762.0,A
+Spain,Millet,Production,2005,t,696.0,A
+Spain,Millet,Production,2006,t,604.0,A
+Spain,Millet,Production,2007,t,517.0,A
+Spain,Millet,Production,2008,t,550.0,E
+Spain,Millet,Production,2009,t,1248.0,A
+Spain,Millet,Production,2010,t,1070.0,A
+Spain,Millet,Production,2011,t,688.0,A
+Spain,Millet,Production,2012,t,646.0,A
+Spain,Millet,Production,2013,t,625.0,A
+Spain,Millet,Production,2014,t,653.0,E
+Spain,Millet,Production,2015,t,600.0,E
+Spain,Millet,Production,2016,t,1322.0,A
+Spain,Millet,Production,2017,t,1540.0,A
+Spain,Oats,Area harvested,2001,ha,445926.0,A
+Spain,Oats,Area harvested,2002,ha,455185.0,A
+Spain,Oats,Area harvested,2003,ha,477000.0,A
+Spain,Oats,Area harvested,2004,ha,479801.0,A
+Spain,Oats,Area harvested,2005,ha,457847.0,A
+Spain,Oats,Area harvested,2006,ha,524389.0,A
+Spain,Oats,Area harvested,2007,ha,531432.0,A
+Spain,Oats,Area harvested,2008,ha,505511.0,A
+Spain,Oats,Area harvested,2009,ha,561238.0,A
+Spain,Oats,Area harvested,2010,ha,511329.0,A
+Spain,Oats,Area harvested,2011,ha,508344.0,A
+Spain,Oats,Area harvested,2012,ha,438700.0,A
+Spain,Oats,Area harvested,2013,ha,444500.0,A
+Spain,Oats,Area harvested,2014,ha,430280.0,A
+Spain,Oats,Area harvested,2015,ha,490041.0,A
+Spain,Oats,Area harvested,2016,ha,509849.0,A
+Spain,Oats,Area harvested,2017,ha,558767.0,A
+Spain,Oats,Area harvested,2018,ha,556500.0,A
+Spain,Oats,Area harvested,2019,ha,453430.0,A
+Spain,Oats,Area harvested,2020,ha,506170.0,A
+Spain,Oats,Area harvested,2021,ha,504000.0,A
+Spain,Oats,Area harvested,2022,ha,459120.0,A
+Spain,Oats,Area harvested,2023,ha,466760.0,A
+Spain,Oats,Production,2001,t,665200.0,A
+Spain,Oats,Production,2002,t,916000.0,A
+Spain,Oats,Production,2003,t,873400.0,A
+Spain,Oats,Production,2004,t,1042975.0,A
+Spain,Oats,Production,2005,t,542108.0,A
+Spain,Oats,Production,2006,t,948185.0,A
+Spain,Oats,Production,2007,t,1309450.0,A
+Spain,Oats,Production,2008,t,1188300.0,A
+Spain,Oats,Production,2009,t,923946.0,A
+Spain,Oats,Production,2010,t,1024661.0,A
+Spain,Oats,Production,2011,t,1119214.0,A
+Spain,Oats,Production,2012,t,683500.0,A
+Spain,Oats,Production,2013,t,957700.0,A
+Spain,Oats,Production,2014,t,649097.0,A
+Spain,Oats,Production,2015,t,790432.0,A
+Spain,Oats,Production,2016,t,1110117.0,A
+Spain,Oats,Production,2017,t,843259.0,A
+Spain,Oats,Production,2018,t,1547460.0,A
+Spain,Oats,Production,2019,t,841200.0,A
+Spain,Oats,Production,2020,t,1377690.0,A
+Spain,Oats,Production,2021,t,1194500.0,A
+Spain,Oats,Production,2022,t,867850.0,A
+Spain,Oats,Production,2023,t,464140.0,A
+Spain,Potatoes,Area harvested,2001,ha,115126.0,A
+Spain,Potatoes,Area harvested,2002,ha,110146.0,A
+Spain,Potatoes,Area harvested,2003,ha,101101.0,A
+Spain,Potatoes,Area harvested,2004,ha,102120.0,A
+Spain,Potatoes,Area harvested,2005,ha,94998.0,A
+Spain,Potatoes,Area harvested,2006,ha,87199.0,A
+Spain,Potatoes,Area harvested,2007,ha,85728.0,A
+Spain,Potatoes,Area harvested,2008,ha,81825.0,A
+Spain,Potatoes,Area harvested,2009,ha,85366.0,A
+Spain,Potatoes,Area harvested,2010,ha,79162.0,A
+Spain,Potatoes,Area harvested,2011,ha,79865.0,A
+Spain,Potatoes,Area harvested,2012,ha,72023.0,A
+Spain,Potatoes,Area harvested,2013,ha,71100.0,A
+Spain,Potatoes,Area harvested,2014,ha,75956.0,A
+Spain,Potatoes,Area harvested,2015,ha,71676.0,A
+Spain,Potatoes,Area harvested,2016,ha,72136.0,A
+Spain,Potatoes,Area harvested,2017,ha,70878.0,A
+Spain,Potatoes,Area harvested,2018,ha,67490.0,A
+Spain,Potatoes,Area harvested,2019,ha,66650.0,A
+Spain,Potatoes,Area harvested,2020,ha,65400.0,A
+Spain,Potatoes,Area harvested,2021,ha,63280.0,A
+Spain,Potatoes,Area harvested,2022,ha,60060.0,A
+Spain,Potatoes,Area harvested,2023,ha,59360.0,A
+Spain,Potatoes,Production,2001,t,2992422.0,A
+Spain,Potatoes,Production,2002,t,3078140.0,A
+Spain,Potatoes,Production,2003,t,2664955.0,A
+Spain,Potatoes,Production,2004,t,2773567.0,A
+Spain,Potatoes,Production,2005,t,2563464.0,A
+Spain,Potatoes,Production,2006,t,2515001.0,A
+Spain,Potatoes,Production,2007,t,2479582.0,A
+Spain,Potatoes,Production,2008,t,2145171.0,A
+Spain,Potatoes,Production,2009,t,2719291.0,A
+Spain,Potatoes,Production,2010,t,2326654.0,A
+Spain,Potatoes,Production,2011,t,2455101.0,A
+Spain,Potatoes,Production,2012,t,2192284.0,A
+Spain,Potatoes,Production,2013,t,2199600.0,A
+Spain,Potatoes,Production,2014,t,2543930.0,A
+Spain,Potatoes,Production,2015,t,2284073.0,A
+Spain,Potatoes,Production,2016,t,2246204.0,A
+Spain,Potatoes,Production,2017,t,2239470.0,A
+Spain,Potatoes,Production,2018,t,2010930.0,A
+Spain,Potatoes,Production,2019,t,2259320.0,A
+Spain,Potatoes,Production,2020,t,2051830.0,A
+Spain,Potatoes,Production,2021,t,2081110.0,A
+Spain,Potatoes,Production,2022,t,1881920.0,A
+Spain,Potatoes,Production,2023,t,1921850.0,A
+Spain,Rice,Area harvested,2001,ha,115594.0,A
+Spain,Rice,Area harvested,2002,ha,113468.0,A
+Spain,Rice,Area harvested,2003,ha,117500.0,A
+Spain,Rice,Area harvested,2004,ha,122632.0,A
+Spain,Rice,Area harvested,2005,ha,119150.0,A
+Spain,Rice,Area harvested,2006,ha,106535.0,A
+Spain,Rice,Area harvested,2007,ha,101565.0,A
+Spain,Rice,Area harvested,2008,ha,96100.0,A
+Spain,Rice,Area harvested,2009,ha,119300.0,A
+Spain,Rice,Area harvested,2010,ha,122184.0,A
+Spain,Rice,Area harvested,2011,ha,122368.0,A
+Spain,Rice,Area harvested,2012,ha,112819.0,A
+Spain,Rice,Area harvested,2013,ha,112000.0,A
+Spain,Rice,Area harvested,2014,ha,110419.0,A
+Spain,Rice,Area harvested,2015,ha,109290.0,A
+Spain,Rice,Area harvested,2016,ha,109272.0,A
+Spain,Rice,Area harvested,2017,ha,107604.0,A
+Spain,Rice,Area harvested,2018,ha,105010.0,A
+Spain,Rice,Area harvested,2019,ha,103370.0,A
+Spain,Rice,Area harvested,2020,ha,102060.0,A
+Spain,Rice,Area harvested,2021,ha,84680.0,A
+Spain,Rice,Area harvested,2022,ha,56040.0,A
+Spain,Rice,Area harvested,2023,ha,55120.0,A
+Spain,Rice,Production,2001,t,876148.0,A
+Spain,Rice,Production,2002,t,818920.0,A
+Spain,Rice,Production,2003,t,855000.0,A
+Spain,Rice,Production,2004,t,883131.0,A
+Spain,Rice,Production,2005,t,824114.0,A
+Spain,Rice,Production,2006,t,724351.0,A
+Spain,Rice,Production,2007,t,723426.0,A
+Spain,Rice,Production,2008,t,665200.0,A
+Spain,Rice,Production,2009,t,913754.0,A
+Spain,Rice,Production,2010,t,927817.0,A
+Spain,Rice,Production,2011,t,927554.0,A
+Spain,Rice,Production,2012,t,899602.0,A
+Spain,Rice,Production,2013,t,872500.0,A
+Spain,Rice,Production,2014,t,861103.0,A
+Spain,Rice,Production,2015,t,847026.0,A
+Spain,Rice,Production,2016,t,835400.0,A
+Spain,Rice,Production,2017,t,835178.0,A
+Spain,Rice,Production,2018,t,798880.0,A
+Spain,Rice,Production,2019,t,778780.0,A
+Spain,Rice,Production,2020,t,739230.0,A
+Spain,Rice,Production,2021,t,617180.0,A
+Spain,Rice,Production,2022,t,350420.0,A
+Spain,Rice,Production,2023,t,334100.0,A
+Spain,Rye,Area harvested,2001,ha,102058.0,A
+Spain,Rye,Area harvested,2002,ha,102103.0,A
+Spain,Rye,Area harvested,2003,ha,91300.0,A
+Spain,Rye,Area harvested,2004,ha,90669.0,A
+Spain,Rye,Area harvested,2005,ha,88746.0,A
+Spain,Rye,Area harvested,2006,ha,106073.0,A
+Spain,Rye,Area harvested,2007,ha,111744.0,A
+Spain,Rye,Area harvested,2008,ha,111513.0,A
+Spain,Rye,Area harvested,2009,ha,132161.0,A
+Spain,Rye,Area harvested,2010,ha,135488.0,A
+Spain,Rye,Area harvested,2011,ha,149321.0,A
+Spain,Rye,Area harvested,2012,ha,161702.0,A
+Spain,Rye,Area harvested,2013,ha,155700.0,A
+Spain,Rye,Area harvested,2014,ha,170185.0,A
+Spain,Rye,Area harvested,2015,ha,179048.0,A
+Spain,Rye,Area harvested,2016,ha,155256.0,A
+Spain,Rye,Area harvested,2017,ha,108080.0,A
+Spain,Rye,Area harvested,2018,ha,136250.0,A
+Spain,Rye,Area harvested,2019,ha,138090.0,A
+Spain,Rye,Area harvested,2020,ha,137590.0,A
+Spain,Rye,Area harvested,2021,ha,118200.0,A
+Spain,Rye,Area harvested,2022,ha,99620.0,A
+Spain,Rye,Area harvested,2023,ha,84010.0,A
+Spain,Rye,Production,2001,t,101452.0,A
+Spain,Rye,Production,2002,t,176556.0,A
+Spain,Rye,Production,2003,t,184400.0,A
+Spain,Rye,Production,2004,t,162718.0,A
+Spain,Rye,Production,2005,t,129096.0,A
+Spain,Rye,Production,2006,t,164997.0,A
+Spain,Rye,Production,2007,t,261369.0,A
+Spain,Rye,Production,2008,t,283212.0,A
+Spain,Rye,Production,2009,t,180666.0,A
+Spain,Rye,Production,2010,t,258380.0,A
+Spain,Rye,Production,2011,t,366700.0,A
+Spain,Rye,Production,2012,t,256675.0,A
+Spain,Rye,Production,2013,t,384300.0,A
+Spain,Rye,Production,2014,t,290970.0,A
+Spain,Rye,Production,2015,t,331930.0,A
+Spain,Rye,Production,2016,t,377355.0,A
+Spain,Rye,Production,2017,t,139178.0,A
+Spain,Rye,Production,2018,t,404280.0,A
+Spain,Rye,Production,2019,t,261550.0,A
+Spain,Rye,Production,2020,t,407620.0,A
+Spain,Rye,Production,2021,t,315750.0,A
+Spain,Rye,Production,2022,t,188880.0,A
+Spain,Rye,Production,2023,t,121970.0,A
+Spain,Sorghum,Area harvested,2001,ha,8548.0,A
+Spain,Sorghum,Area harvested,2002,ha,7597.0,A
+Spain,Sorghum,Area harvested,2003,ha,6420.0,A
+Spain,Sorghum,Area harvested,2004,ha,7155.0,A
+Spain,Sorghum,Area harvested,2005,ha,6511.0,A
+Spain,Sorghum,Area harvested,2006,ha,5420.0,A
+Spain,Sorghum,Area harvested,2007,ha,7100.0,A
+Spain,Sorghum,Area harvested,2008,ha,6829.0,A
+Spain,Sorghum,Area harvested,2009,ha,7541.0,A
+Spain,Sorghum,Area harvested,2010,ha,7140.0,A
+Spain,Sorghum,Area harvested,2011,ha,8482.0,A
+Spain,Sorghum,Area harvested,2012,ha,7700.0,A
+Spain,Sorghum,Area harvested,2013,ha,9000.0,A
+Spain,Sorghum,Area harvested,2014,ha,7288.0,A
+Spain,Sorghum,Area harvested,2015,ha,8375.0,A
+Spain,Sorghum,Area harvested,2016,ha,8124.0,A
+Spain,Sorghum,Area harvested,2017,ha,6958.0,A
+Spain,Sorghum,Area harvested,2018,ha,5970.0,A
+Spain,Sorghum,Area harvested,2019,ha,6560.0,A
+Spain,Sorghum,Area harvested,2020,ha,5250.0,A
+Spain,Sorghum,Area harvested,2021,ha,4330.0,A
+Spain,Sorghum,Area harvested,2022,ha,4710.0,A
+Spain,Sorghum,Area harvested,2023,ha,6510.0,A
+Spain,Sorghum,Production,2001,t,33084.0,A
+Spain,Sorghum,Production,2002,t,28846.0,A
+Spain,Sorghum,Production,2003,t,21315.0,A
+Spain,Sorghum,Production,2004,t,24581.0,A
+Spain,Sorghum,Production,2005,t,22119.0,A
+Spain,Sorghum,Production,2006,t,20519.0,A
+Spain,Sorghum,Production,2007,t,26000.0,A
+Spain,Sorghum,Production,2008,t,22397.0,A
+Spain,Sorghum,Production,2009,t,32782.0,A
+Spain,Sorghum,Production,2010,t,36561.0,A
+Spain,Sorghum,Production,2011,t,36643.0,A
+Spain,Sorghum,Production,2012,t,27400.0,A
+Spain,Sorghum,Production,2013,t,45100.0,A
+Spain,Sorghum,Production,2014,t,47661.0,A
+Spain,Sorghum,Production,2015,t,50335.0,A
+Spain,Sorghum,Production,2016,t,36361.0,A
+Spain,Sorghum,Production,2017,t,30138.0,A
+Spain,Sorghum,Production,2018,t,26180.0,A
+Spain,Sorghum,Production,2019,t,25730.0,A
+Spain,Sorghum,Production,2020,t,21560.0,A
+Spain,Sorghum,Production,2021,t,16490.0,A
+Spain,Sorghum,Production,2022,t,14970.0,A
+Spain,Sorghum,Production,2023,t,31380.0,A
+Spain,Soya beans,Area harvested,2001,ha,2477.0,A
+Spain,Soya beans,Area harvested,2002,ha,600.0,A
+Spain,Soya beans,Area harvested,2003,ha,272.0,A
+Spain,Soya beans,Area harvested,2004,ha,148.0,A
+Spain,Soya beans,Area harvested,2005,ha,1123.0,A
+Spain,Soya beans,Area harvested,2006,ha,630.0,A
+Spain,Soya beans,Area harvested,2007,ha,344.0,A
+Spain,Soya beans,Area harvested,2008,ha,251.0,A
+Spain,Soya beans,Area harvested,2009,ha,1247.0,A
+Spain,Soya beans,Area harvested,2010,ha,766.0,A
+Spain,Soya beans,Area harvested,2011,ha,699.0,A
+Spain,Soya beans,Area harvested,2012,ha,481.0,A
+Spain,Soya beans,Area harvested,2013,ha,500.0,A
+Spain,Soya beans,Area harvested,2014,ha,805.0,A
+Spain,Soya beans,Area harvested,2015,ha,1317.0,A
+Spain,Soya beans,Area harvested,2016,ha,995.0,A
+Spain,Soya beans,Area harvested,2017,ha,1692.0,A
+Spain,Soya beans,Area harvested,2018,ha,1480.0,A
+Spain,Soya beans,Area harvested,2019,ha,1570.0,A
+Spain,Soya beans,Area harvested,2020,ha,1450.0,A
+Spain,Soya beans,Area harvested,2021,ha,1570.0,A
+Spain,Soya beans,Area harvested,2022,ha,1330.0,A
+Spain,Soya beans,Area harvested,2023,ha,2440.0,A
+Spain,Soya beans,Production,2001,t,6637.0,A
+Spain,Soya beans,Production,2002,t,1600.0,A
+Spain,Soya beans,Production,2003,t,623.0,A
+Spain,Soya beans,Production,2004,t,394.0,A
+Spain,Soya beans,Production,2005,t,2797.0,A
+Spain,Soya beans,Production,2006,t,1519.0,A
+Spain,Soya beans,Production,2007,t,920.0,A
+Spain,Soya beans,Production,2008,t,748.0,A
+Spain,Soya beans,Production,2009,t,2767.0,A
+Spain,Soya beans,Production,2010,t,1812.0,A
+Spain,Soya beans,Production,2011,t,1740.0,A
+Spain,Soya beans,Production,2012,t,1333.0,A
+Spain,Soya beans,Production,2013,t,1400.0,A
+Spain,Soya beans,Production,2014,t,2650.0,A
+Spain,Soya beans,Production,2015,t,4106.0,A
+Spain,Soya beans,Production,2016,t,2868.56,A
+Spain,Soya beans,Production,2017,t,4599.0,A
+Spain,Soya beans,Production,2018,t,4350.0,A
+Spain,Soya beans,Production,2019,t,5170.0,A
+Spain,Soya beans,Production,2020,t,4620.0,A
+Spain,Soya beans,Production,2021,t,4770.0,A
+Spain,Soya beans,Production,2022,t,3790.0,A
+Spain,Soya beans,Production,2023,t,7670.0,A
+Spain,Sugar cane,Area harvested,2001,ha,967.0,A
+Spain,Sugar cane,Area harvested,2002,ha,882.0,A
+Spain,Sugar cane,Area harvested,2003,ha,1100.0,A
+Spain,Sugar cane,Area harvested,2004,ha,1095.0,A
+Spain,Sugar cane,Area harvested,2005,ha,614.0,A
+Spain,Sugar cane,Area harvested,2006,ha,292.0,A
+Spain,Sugar cane,Area harvested,2007,ha,10.0,A
+Spain,Sugar cane,Area harvested,2008,ha,0.0,A
+Spain,Sugar cane,Area harvested,2009,ha,3.0,A
+Spain,Sugar cane,Area harvested,2010,ha,5.0,A
+Spain,Sugar cane,Area harvested,2011,ha,2.0,A
+Spain,Sugar cane,Area harvested,2012,ha,6.0,A
+Spain,Sugar cane,Area harvested,2013,ha,8.0,A
+Spain,Sugar cane,Area harvested,2014,ha,6.0,I
+Spain,Sugar cane,Area harvested,2015,ha,7.0,I
+Spain,Sugar cane,Area harvested,2016,ha,17.0,A
+Spain,Sugar cane,Area harvested,2017,ha,19.0,A
+Spain,Sugar cane,Production,2001,t,85845.0,A
+Spain,Sugar cane,Production,2002,t,78604.0,A
+Spain,Sugar cane,Production,2003,t,83349.0,A
+Spain,Sugar cane,Production,2004,t,66810.0,A
+Spain,Sugar cane,Production,2005,t,43405.0,A
+Spain,Sugar cane,Production,2006,t,16425.0,A
+Spain,Sugar cane,Production,2007,t,522.0,A
+Spain,Sugar cane,Production,2008,t,0.0,A
+Spain,Sugar cane,Production,2009,t,147.29,I
+Spain,Sugar cane,Production,2010,t,220.0,A
+Spain,Sugar cane,Production,2011,t,100.0,A
+Spain,Sugar cane,Production,2012,t,285.0,A
+Spain,Sugar cane,Production,2013,t,390.0,A
+Spain,Sugar cane,Production,2014,t,258.33,E
+Spain,Sugar cane,Production,2015,t,311.11,E
+Spain,Sugar cane,Production,2016,t,480.0,A
+Spain,Sugar cane,Production,2017,t,1100.0,A
+Spain,Wheat,Area harvested,2001,ha,2177005.0,A
+Spain,Wheat,Area harvested,2002,ha,2406643.0,A
+Spain,Wheat,Area harvested,2003,ha,2151500.0,A
+Spain,Wheat,Area harvested,2004,ha,2175028.0,A
+Spain,Wheat,Area harvested,2005,ha,2274109.0,A
+Spain,Wheat,Area harvested,2006,ha,1920233.0,A
+Spain,Wheat,Area harvested,2007,ha,1803313.0,A
+Spain,Wheat,Area harvested,2008,ha,2067000.0,A
+Spain,Wheat,Area harvested,2009,ha,1772752.0,A
+Spain,Wheat,Area harvested,2010,ha,1948073.0,A
+Spain,Wheat,Area harvested,2011,ha,1994653.0,A
+Spain,Wheat,Area harvested,2012,ha,2188171.0,A
+Spain,Wheat,Area harvested,2013,ha,2125000.0,A
+Spain,Wheat,Area harvested,2014,ha,2171200.0,A
+Spain,Wheat,Area harvested,2015,ha,2176354.0,A
+Spain,Wheat,Area harvested,2016,ha,2256848.0,A
+Spain,Wheat,Area harvested,2017,ha,2096058.0,A
+Spain,Wheat,Area harvested,2018,ha,2063680.0,A
+Spain,Wheat,Area harvested,2019,ha,1920090.0,A
+Spain,Wheat,Area harvested,2020,ha,1914660.0,A
+Spain,Wheat,Area harvested,2021,ha,2128470.0,A
+Spain,Wheat,Area harvested,2022,ha,2172700.0,A
+Spain,Wheat,Area harvested,2023,ha,1957760.0,A
+Spain,Wheat,Production,2001,t,5007698.0,A
+Spain,Wheat,Production,2002,t,6822160.0,A
+Spain,Wheat,Production,2003,t,6290100.0,A
+Spain,Wheat,Production,2004,t,7096724.0,A
+Spain,Wheat,Production,2005,t,4026694.0,A
+Spain,Wheat,Production,2006,t,5521582.0,A
+Spain,Wheat,Production,2007,t,6436359.0,A
+Spain,Wheat,Production,2008,t,6714300.0,A
+Spain,Wheat,Production,2009,t,4804772.0,A
+Spain,Wheat,Production,2010,t,5941197.0,A
+Spain,Wheat,Production,2011,t,6876657.0,A
+Spain,Wheat,Production,2012,t,5189828.0,A
+Spain,Wheat,Production,2013,t,7744900.0,A
+Spain,Wheat,Production,2014,t,6471400.0,A
+Spain,Wheat,Production,2015,t,6362694.0,A
+Spain,Wheat,Production,2016,t,7873135.0,A
+Spain,Wheat,Production,2017,t,4875957.0,A
+Spain,Wheat,Production,2018,t,8322510.0,A
+Spain,Wheat,Production,2019,t,6041170.0,A
+Spain,Wheat,Production,2020,t,8143510.0,A
+Spain,Wheat,Production,2021,t,8564630.0,A
+Spain,Wheat,Production,2022,t,6508800.0,A
+Spain,Wheat,Production,2023,t,4049230.0,A

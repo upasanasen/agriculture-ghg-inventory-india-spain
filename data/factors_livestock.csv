@@ -1,0 +1,27 @@
+country,species,faostat_item,enteric_ef,enteric_ref,manure_ch4_ef,manure_ch4_ref,mass_kg,mass_ref,nex_rate,nex_ref,ef3_prp,group
+India,Dairy cattle,"Cattle, dairy",58,Table 10.11 Indian Subcontinent,5,Table 10.14 Indian Subcontinent 26C,275,Table 10A-4,0.47,Table 10.19 Asia,0.02,dairy
+India,Other cattle,"Cattle, non-dairy",27,Table 10.11 Indian Subcontinent,2,Table 10.14 Indian Subcontinent 26C,110,Table 10A-5,0.34,Table 10.19 Asia,0.02,other_cattle
+India,Buffalo,Buffalo,55,Table 10.10,5,Table 10.14 Indian Subcontinent 26C,295,Table 10A-6,0.32,Table 10.19 Asia,0.02,buffalo
+India,Sheep,Sheep,5,Table 10.10 developing,0.20,Table 10.15 developing warm,28,Table 10A-9 developing,1.17,Table 10.19 Asia,0.01,grazing
+India,Goats,Goats,5,Table 10.10,0.22,Table 10.15 developing warm,30,Table 10A-9 developing,1.37,Table 10.19 Asia,0.01,grazing
+India,Camels,Camels,46,Table 10.10,2.56,Table 10.15 developing warm,217,Table 10A-9,0.46,Table 10.19 Asia,0.01,grazing
+India,Horses,Horses,18,Table 10.10,2.19,Table 10.15 developing warm,238,Table 10A-9 developing,0.46,Table 10.19 Asia,0.01,grazing
+India,Mules and asses,Mules and Asses,10,Table 10.10,1.20,Table 10.15 developing warm,130,Table 10A-9,0.46,Table 10.19 Asia,0.01,grazing
+India,Market swine,"Swine, market",1.0,Table 10.10 developing,6,Table 10.14 Indian Subcontinent 26C,28,Table 10A-7,0.42,Table 10.19 Asia,0.02,swine
+India,Breeding swine,"Swine, breeding",1.0,Table 10.10 developing,6,Table 10.14 Indian Subcontinent 26C,28,Table 10A-8,0.24,Table 10.19 Asia,0.02,swine
+India,Layers,"Chickens, layers",0,Table 10.10 no factor,0.02,Table 10.15 developing,1.8,Table 10A-9 developed value (assumed),0.82,Table 10.19 Asia hens,0.02,poultry
+India,Broilers,"Chickens, broilers",0,Table 10.10 no factor,0.02,Table 10.15 developing,0.9,Table 10A-9 developed value (assumed),1.10,Table 10.19 Asia,0.02,poultry
+India,Ducks,Ducks,0,Table 10.10 no factor,0.02,Table 10.15 developing,2.7,Table 10A-9 developed value (assumed),0.83,Table 10.19 Asia,0.02,poultry
+Spain,Dairy cattle,"Cattle, dairy",117,Table 10.11 Western Europe,29,Table 10.14 Western Europe 14C,600,Table 10A-4,0.48,Table 10.19 Western Europe,0.02,dairy
+Spain,Other cattle,"Cattle, non-dairy",57,Table 10.11 Western Europe,8,Table 10.14 Western Europe 14C,420,Table 10A-5,0.33,Table 10.19 Western Europe,0.02,other_cattle
+Spain,Buffalo,Buffalo,55,Table 10.10,5,Table 10.14 Western Europe 14C,380,Table 10A-6,0.32,Table 10.19 Western Europe,0.02,buffalo
+Spain,Sheep,Sheep,8,Table 10.10 developed,0.19,Table 10.15 developed cool,48.5,Table 10A-9 developed,0.85,Table 10.19 Western Europe,0.01,grazing
+Spain,Goats,Goats,5,Table 10.10,0.13,Table 10.15 developed cool,38.5,Table 10A-9 developed,1.28,Table 10.19 Western Europe,0.01,grazing
+Spain,Horses,Horses,18,Table 10.10,1.56,Table 10.15 developed cool,377,Table 10A-9 developed,0.26,Table 10.19 Western Europe,0.01,grazing
+Spain,Mules and asses,Mules and Asses,10,Table 10.10,0.76,Table 10.15 developed cool,130,Table 10A-9,0.26,Table 10.19 Western Europe,0.01,grazing
+Spain,Market swine,"Swine, market",1.5,Table 10.10 developed,8,Table 10.14 Western Europe 14C,50,Table 10A-7,0.51,Table 10.19 Western Europe,0.02,swine
+Spain,Breeding swine,"Swine, breeding",1.5,Table 10.10 developed,12,Table 10.14 Western Europe 14C,198,Table 10A-8,0.42,Table 10.19 Western Europe,0.02,swine
+Spain,Layers,"Chickens, layers",0,Table 10.10 no factor,0.03,Table 10.15 developed layers dry,1.8,Table 10A-9,0.96,Table 10.19 Western Europe hens,0.02,poultry
+Spain,Broilers,"Chickens, broilers",0,Table 10.10 no factor,0.02,Table 10.15 developed,0.9,Table 10A-9,1.10,Table 10.19 Western Europe,0.02,poultry
+Spain,Turkeys,Turkeys,0,Table 10.10 no factor,0.09,Table 10.15 developed,6.8,Table 10A-9,0.74,Table 10.19 Western Europe,0.02,poultry
+Spain,Ducks,Ducks,0,Table 10.10 no factor,0.02,Table 10.15 developed cool,2.7,Table 10A-9,0.83,Table 10.19 Western Europe,0.02,poultry

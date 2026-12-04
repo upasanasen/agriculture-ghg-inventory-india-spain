@@ -1,0 +1,93 @@
+Area,Item,Year,Unit,Value,Flag
+India,Agricultural land,2001,1000 ha,180487.0,A
+India,Agricultural land,2002,1000 ha,180560.0,A
+India,Agricultural land,2003,1000 ha,180249.0,A
+India,Agricultural land,2004,1000 ha,180375.0,A
+India,Agricultural land,2005,1000 ha,180126.0,A
+India,Agricultural land,2006,1000 ha,179906.0,A
+India,Agricultural land,2007,1000 ha,179620.0,A
+India,Agricultural land,2008,1000 ha,179757.0,A
+India,Agricultural land,2009,1000 ha,180068.0,A
+India,Agricultural land,2010,1000 ha,179573.0,A
+India,Agricultural land,2011,1000 ha,179670.0,A
+India,Agricultural land,2012,1000 ha,179642.0,A
+India,Agricultural land,2013,1000 ha,179698.0,A
+India,Agricultural land,2014,1000 ha,179728.0,A
+India,Agricultural land,2015,1000 ha,179675.0,A
+India,Agricultural land,2016,1000 ha,179578.0,A
+India,Agricultural land,2017,1000 ha,179236.0,A
+India,Agricultural land,2018,1000 ha,179116.0,A
+India,Agricultural land,2019,1000 ha,179045.0,A
+India,Agricultural land,2020,1000 ha,178528.0,A
+India,Agricultural land,2021,1000 ha,178542.33,I
+India,Agricultural land,2022,1000 ha,178556.67,I
+India,Agricultural land,2023,1000 ha,178571.0,A
+India,Cropland,2001,1000 ha,169825.0,A
+India,Cropland,2002,1000 ha,170032.0,A
+India,Cropland,2003,1000 ha,169799.0,A
+India,Cropland,2004,1000 ha,169891.0,A
+India,Cropland,2005,1000 ha,169674.0,A
+India,Cropland,2006,1000 ha,169462.0,A
+India,Cropland,2007,1000 ha,169202.0,A
+India,Cropland,2008,1000 ha,169395.0,A
+India,Cropland,2009,1000 ha,169724.0,A
+India,Cropland,2010,1000 ha,169234.0,A
+India,Cropland,2011,1000 ha,169369.0,A
+India,Cropland,2012,1000 ha,169346.0,A
+India,Cropland,2013,1000 ha,169442.0,A
+India,Cropland,2014,1000 ha,169463.0,A
+India,Cropland,2015,1000 ha,169413.0,A
+India,Cropland,2016,1000 ha,169317.0,A
+India,Cropland,2017,1000 ha,168895.0,A
+India,Cropland,2018,1000 ha,168778.0,A
+India,Cropland,2019,1000 ha,168669.0,A
+India,Cropland,2020,1000 ha,168048.0,A
+India,Cropland,2021,1000 ha,168139.67,I
+India,Cropland,2022,1000 ha,168231.33,I
+India,Cropland,2023,1000 ha,168323.0,A
+Spain,Agricultural land,2001,1000 ha,29520.0,A
+Spain,Agricultural land,2002,1000 ha,29419.0,A
+Spain,Agricultural land,2003,1000 ha,29153.0,A
+Spain,Agricultural land,2004,1000 ha,29071.0,A
+Spain,Agricultural land,2005,1000 ha,29164.0,A
+Spain,Agricultural land,2006,1000 ha,28613.0,A
+Spain,Agricultural land,2007,1000 ha,28004.0,A
+Spain,Agricultural land,2008,1000 ha,28142.0,A
+Spain,Agricultural land,2009,1000 ha,27970.0,A
+Spain,Agricultural land,2010,1000 ha,27545.0,A
+Spain,Agricultural land,2011,1000 ha,27014.0,A
+Spain,Agricultural land,2012,1000 ha,26942.0,A
+Spain,Agricultural land,2013,1000 ha,26733.2,A
+Spain,Agricultural land,2014,1000 ha,26578.0,A
+Spain,Agricultural land,2015,1000 ha,26576.5,A
+Spain,Agricultural land,2016,1000 ha,26265.7,A
+Spain,Agricultural land,2017,1000 ha,26295.53,A
+Spain,Agricultural land,2018,1000 ha,26183.3239,A
+Spain,Agricultural land,2019,1000 ha,26206.6906,A
+Spain,Agricultural land,2020,1000 ha,26142.6381,A
+Spain,Agricultural land,2021,1000 ha,26228.4464,A
+Spain,Agricultural land,2022,1000 ha,26663.3633,A
+Spain,Agricultural land,2023,1000 ha,24772.662,A
+Spain,Cropland,2001,1000 ha,18044.0,A
+Spain,Cropland,2002,1000 ha,17886.0,A
+Spain,Cropland,2003,1000 ha,17981.0,A
+Spain,Cropland,2004,1000 ha,17957.0,A
+Spain,Cropland,2005,1000 ha,17844.0,A
+Spain,Cropland,2006,1000 ha,17578.0,A
+Spain,Cropland,2007,1000 ha,17396.0,A
+Spain,Cropland,2008,1000 ha,17272.0,A
+Spain,Cropland,2009,1000 ha,17216.0,A
+Spain,Cropland,2010,1000 ha,17221.0,A
+Spain,Cropland,2011,1000 ha,16992.0,A
+Spain,Cropland,2012,1000 ha,17539.0,A
+Spain,Cropland,2013,1000 ha,17133.0,A
+Spain,Cropland,2014,1000 ha,17188.0,A
+Spain,Cropland,2015,1000 ha,17187.89,A
+Spain,Cropland,2016,1000 ha,17033.01,A
+Spain,Cropland,2017,1000 ha,16985.167,A
+Spain,Cropland,2018,1000 ha,16770.3639,A
+Spain,Cropland,2019,1000 ha,16759.8066,A
+Spain,Cropland,2020,1000 ha,16646.3951,A
+Spain,Cropland,2021,1000 ha,16609.8164,A
+Spain,Cropland,2022,1000 ha,16777.5213,A
+Spain,Cropland,2023,1000 ha,16606.512,A

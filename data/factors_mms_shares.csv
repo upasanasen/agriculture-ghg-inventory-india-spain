@@ -1,0 +1,46 @@
+country,group,system,share,ref
+India,dairy,liquid_slurry,0.01,Table 10A-4 Indian Subcontinent
+India,dairy,pasture,0.27,Table 10A-4 Indian Subcontinent
+India,dairy,daily_spread,0.19,Table 10A-4 Indian Subcontinent
+India,dairy,digester,0.01,Table 10A-4 Indian Subcontinent
+India,dairy,burned_for_fuel,0.51,Table 10A-4 Indian Subcontinent
+India,other_cattle,liquid_slurry,0.01,Table 10A-5 Indian Subcontinent
+India,other_cattle,dry_lot,0.04,Table 10A-5 Indian Subcontinent
+India,other_cattle,pasture,0.22,Table 10A-5 Indian Subcontinent
+India,other_cattle,daily_spread,0.20,Table 10A-5 Indian Subcontinent
+India,other_cattle,digester,0.01,Table 10A-5 Indian Subcontinent
+India,other_cattle,burned_for_fuel,0.53,Table 10A-5 Indian Subcontinent
+India,buffalo,dry_lot,0.04,Table 10A-6 Indian Subcontinent
+India,buffalo,pasture,0.19,Table 10A-6 Indian Subcontinent
+India,buffalo,daily_spread,0.21,Table 10A-6 Indian Subcontinent
+India,buffalo,digester,0.01,Table 10A-6 Indian Subcontinent
+India,buffalo,burned_for_fuel,0.55,Table 10A-6 Indian Subcontinent
+India,swine,lagoon,0.09,Tables 10A-7 and 10A-8 Indian Subcontinent
+India,swine,liquid_slurry,0.22,Tables 10A-7 and 10A-8 Indian Subcontinent
+India,swine,solid_storage,0.16,Tables 10A-7 and 10A-8 Indian Subcontinent
+India,swine,dry_lot,0.30,Tables 10A-7 and 10A-8 Indian Subcontinent
+India,swine,pit_storage,0.03,Tables 10A-7 and 10A-8 Indian Subcontinent
+India,swine,daily_spread,0.09,Tables 10A-7 and 10A-8 Indian Subcontinent
+India,swine,digester,0.08,Tables 10A-7 and 10A-8 Indian Subcontinent
+India,swine,other,0.03,Tables 10A-7 and 10A-8 Indian Subcontinent
+India,grazing,pasture,1.00,My assumption. IPCC 2006 gives no default shares for these species
+India,poultry,poultry_with_litter,1.00,My assumption. IPCC 2006 gives no default shares for poultry
+Spain,dairy,liquid_slurry,0.357,Table 10A-4 Western Europe
+Spain,dairy,solid_storage,0.368,Table 10A-4 Western Europe
+Spain,dairy,pasture,0.20,Table 10A-4 Western Europe
+Spain,dairy,daily_spread,0.07,Table 10A-4 Western Europe
+Spain,dairy,other,0.005,Table 10A-4 Western Europe
+Spain,other_cattle,liquid_slurry,0.252,Table 10A-5 Western Europe
+Spain,other_cattle,solid_storage,0.39,Table 10A-5 Western Europe
+Spain,other_cattle,pasture,0.32,Table 10A-5 Western Europe
+Spain,other_cattle,daily_spread,0.018,Table 10A-5 Western Europe
+Spain,other_cattle,other,0.02,Table 10A-5 Western Europe
+Spain,buffalo,liquid_slurry,0.20,Table 10A-6 Western Europe
+Spain,buffalo,dry_lot,0.79,Table 10A-6 Western Europe
+Spain,swine,lagoon,0.087,Tables 10A-7 and 10A-8 Western Europe
+Spain,swine,solid_storage,0.137,Tables 10A-7 and 10A-8 Western Europe
+Spain,swine,pit_storage,0.726,Tables 10A-7 and 10A-8 Western Europe (pit under and over one month)
+Spain,swine,daily_spread,0.02,Tables 10A-7 and 10A-8 Western Europe
+Spain,swine,other,0.03,Tables 10A-7 and 10A-8 Western Europe
+Spain,grazing,pasture,1.00,My assumption. IPCC 2006 gives no default shares for these species
+Spain,poultry,poultry_with_litter,1.00,My assumption. IPCC 2006 gives no default shares for poultry

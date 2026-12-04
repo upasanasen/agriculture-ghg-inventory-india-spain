@@ -1,0 +1,21 @@
+country,source,gas,mean,min,max
+India,Burning of crop residues,CH4,0.935,0.928,0.946
+India,Burning of crop residues,N2O,0.935,0.928,0.946
+India,Crop residues,N2O,1.019,1.017,1.023
+India,Enteric fermentation,CH4,1.0,1.0,1.0
+India,Manure applied to soils,N2O,0.752,0.739,0.761
+India,Manure left on pasture,N2O,0.628,0.618,0.658
+India,Manure management,CH4,1.016,1.014,1.019
+India,Manure management,N2O,1.05,1.016,1.065
+India,Rice cultivation,CH4,0.629,0.629,0.629
+India,Synthetic fertilisers,N2O,1.0,1.0,1.0
+Spain,Burning of crop residues,CH4,1.0,0.999,1.0
+Spain,Burning of crop residues,N2O,1.0,0.999,1.001
+Spain,Crop residues,N2O,1.042,1.038,1.05
+Spain,Enteric fermentation,CH4,1.0,1.0,1.0
+Spain,Manure applied to soils,N2O,0.749,0.726,0.771
+Spain,Manure left on pasture,N2O,1.072,1.061,1.084
+Spain,Manure management,CH4,1.057,1.051,1.065
+Spain,Manure management,N2O,1.027,1.006,1.042
+Spain,Rice cultivation,CH4,0.464,0.464,0.464
+Spain,Synthetic fertilisers,N2O,1.0,1.0,1.0

@@ -1,0 +1,22 @@
+system,animal_class,ef3_n2o_n_per_n,ef3_ref,frac_gas,frac_gas_ref,frac_loss,frac_loss_ref
+lagoon,swine,0,Table 10.21,0.40,Table 10.22,0.78,Table 10.23
+pit_storage,swine,0.002,Table 10.21,0.25,Table 10.22,0.25,Table 10.23
+liquid_slurry,swine,0.005,Table 10.21 with natural crust cover,0.48,Table 10.22,0.48,Table 10.23
+solid_storage,swine,0.005,Table 10.21,0.45,Table 10.22,0.50,Table 10.23
+dry_lot,swine,0.02,Table 10.21,0.45,Table 10.22 swine solid storage (no dry lot value),0.50,Table 10.23 swine solid storage (no dry lot value)
+daily_spread,swine,0,Table 10.21,0.07,Table 10.22 dairy value (no swine value),0.22,Table 10.23 dairy value (no swine value)
+digester,swine,0,Table 10.21,0,No default given. Set to zero,0,No default given. Set to zero
+other,swine,0.005,Table 10.21 solid storage value assumed,0.45,Table 10.22 solid storage assumed,0.50,Table 10.23 solid storage assumed
+liquid_slurry,dairy,0.005,Table 10.21 with natural crust cover,0.40,Table 10.22,0.40,Table 10.23
+solid_storage,dairy,0.005,Table 10.21,0.30,Table 10.22,0.40,Table 10.23
+dry_lot,dairy,0.02,Table 10.21,0.20,Table 10.22,0.30,Table 10.23
+daily_spread,dairy,0,Table 10.21,0.07,Table 10.22,0.22,Table 10.23
+digester,dairy,0,Table 10.21,0,No default given. Set to zero,0,No default given. Set to zero
+other,dairy,0.005,Table 10.21 solid storage value assumed,0.30,Table 10.22 solid storage assumed,0.40,Table 10.23 solid storage assumed
+liquid_slurry,other_cattle,0.005,Table 10.21 with natural crust cover,0.40,Table 10.22 dairy value (no other cattle value),0.40,Table 10.23 dairy value (no other cattle value)
+solid_storage,other_cattle,0.005,Table 10.21,0.45,Table 10.22,0.50,Table 10.23
+dry_lot,other_cattle,0.02,Table 10.21,0.30,Table 10.22,0.40,Table 10.23
+daily_spread,other_cattle,0,Table 10.21,0.07,Table 10.22 dairy value (no other cattle value),0.22,Table 10.23 dairy value (no other cattle value)
+digester,other_cattle,0,Table 10.21,0,No default given. Set to zero,0,No default given. Set to zero
+other,other_cattle,0.005,Table 10.21 solid storage value assumed,0.45,Table 10.22 solid storage assumed,0.50,Table 10.23 solid storage assumed
+poultry_with_litter,poultry,0.001,Table 10.21,0.40,Table 10.22,0.50,Table 10.23

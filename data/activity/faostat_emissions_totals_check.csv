@@ -1,0 +1,691 @@
+Area,Item,Element,Year,Unit,Value,Flag
+India,Crop Residues,Emissions (N2O),2001,kt,68.2361,E
+India,Crop Residues,Emissions (N2O),2002,kt,62.806,E
+India,Crop Residues,Emissions (N2O),2003,kt,67.0245,E
+India,Crop Residues,Emissions (N2O),2004,kt,65.9218,E
+India,Crop Residues,Emissions (N2O),2005,kt,67.4754,E
+India,Crop Residues,Emissions (N2O),2006,kt,69.2138,E
+India,Crop Residues,Emissions (N2O),2007,kt,73.0746,E
+India,Crop Residues,Emissions (N2O),2008,kt,74.0355,E
+India,Crop Residues,Emissions (N2O),2009,kt,71.239,E
+India,Crop Residues,Emissions (N2O),2010,kt,74.2131,E
+India,Crop Residues,Emissions (N2O),2011,kt,79.7291,E
+India,Crop Residues,Emissions (N2O),2012,kt,79.8475,E
+India,Crop Residues,Emissions (N2O),2013,kt,79.7059,E
+India,Crop Residues,Emissions (N2O),2014,kt,81.0391,E
+India,Crop Residues,Emissions (N2O),2015,kt,78.1924,E
+India,Crop Residues,Emissions (N2O),2016,kt,81.6891,E
+India,Crop Residues,Emissions (N2O),2017,kt,83.2904,E
+India,Crop Residues,Emissions (N2O),2018,kt,85.7286,E
+India,Crop Residues,Emissions (N2O),2019,kt,85.6484,E
+India,Crop Residues,Emissions (N2O),2020,kt,89.8933,E
+India,Crop Residues,Emissions (N2O),2021,kt,92.6762,E
+India,Crop Residues,Emissions (N2O),2022,kt,92.4391,E
+India,Crop Residues,Emissions (N2O),2023,kt,96.4352,E
+India,Rice Cultivation,Emissions (CH4),2001,kt,4711.0161,E
+India,Rice Cultivation,Emissions (CH4),2002,kt,4467.4892,E
+India,Rice Cultivation,Emissions (CH4),2003,kt,4472.5139,E
+India,Rice Cultivation,Emissions (CH4),2004,kt,4404.5966,E
+India,Rice Cultivation,Emissions (CH4),2005,kt,4526.1911,E
+India,Rice Cultivation,Emissions (CH4),2006,kt,4636.8074,E
+India,Rice Cultivation,Emissions (CH4),2007,kt,4611.3569,E
+India,Rice Cultivation,Emissions (CH4),2008,kt,4776.8117,E
+India,Rice Cultivation,Emissions (CH4),2009,kt,4468.3252,E
+India,Rice Cultivation,Emissions (CH4),2010,kt,4468.7757,E
+India,Rice Cultivation,Emissions (CH4),2011,kt,4746.7732,E
+India,Rice Cultivation,Emissions (CH4),2012,kt,4517.6837,E
+India,Rice Cultivation,Emissions (CH4),2013,kt,4569.5709,E
+India,Rice Cultivation,Emissions (CH4),2014,kt,4699.0974,E
+India,Rice Cultivation,Emissions (CH4),2015,kt,4638.0965,E
+India,Rice Cultivation,Emissions (CH4),2016,kt,4611.7579,E
+India,Rice Cultivation,Emissions (CH4),2017,kt,4591.5273,E
+India,Rice Cultivation,Emissions (CH4),2018,kt,4685.719,E
+India,Rice Cultivation,Emissions (CH4),2019,kt,4560.7253,E
+India,Rice Cultivation,Emissions (CH4),2020,kt,4750.9716,E
+India,Rice Cultivation,Emissions (CH4),2021,kt,4903.1692,E
+India,Rice Cultivation,Emissions (CH4),2022,kt,4818.091,E
+India,Rice Cultivation,Emissions (CH4),2023,kt,5084.1164,E
+India,Burning - Crop residues,Emissions (CH4),2001,kt,119.3435,E
+India,Burning - Crop residues,Emissions (CH4),2002,kt,116.9268,E
+India,Burning - Crop residues,Emissions (CH4),2003,kt,117.6359,E
+India,Burning - Crop residues,Emissions (CH4),2004,kt,117.4355,E
+India,Burning - Crop residues,Emissions (CH4),2005,kt,119.0972,E
+India,Burning - Crop residues,Emissions (CH4),2006,kt,122.2402,E
+India,Burning - Crop residues,Emissions (CH4),2007,kt,125.8853,E
+India,Burning - Crop residues,Emissions (CH4),2008,kt,127.6648,E
+India,Burning - Crop residues,Emissions (CH4),2009,kt,123.106,E
+India,Burning - Crop residues,Emissions (CH4),2010,kt,123.8231,E
+India,Burning - Crop residues,Emissions (CH4),2011,kt,130.2095,E
+India,Burning - Crop residues,Emissions (CH4),2012,kt,127.909,E
+India,Burning - Crop residues,Emissions (CH4),2013,kt,128.7543,E
+India,Burning - Crop residues,Emissions (CH4),2014,kt,132.9351,E
+India,Burning - Crop residues,Emissions (CH4),2015,kt,131.8983,E
+India,Burning - Crop residues,Emissions (CH4),2016,kt,131.9817,E
+India,Burning - Crop residues,Emissions (CH4),2017,kt,130.5335,E
+India,Burning - Crop residues,Emissions (CH4),2018,kt,131.3018,E
+India,Burning - Crop residues,Emissions (CH4),2019,kt,129.6796,E
+India,Burning - Crop residues,Emissions (CH4),2020,kt,135.1625,E
+India,Burning - Crop residues,Emissions (CH4),2021,kt,137.893,E
+India,Burning - Crop residues,Emissions (CH4),2022,kt,137.3692,E
+India,Burning - Crop residues,Emissions (CH4),2023,kt,145.5171,E
+India,Burning - Crop residues,Emissions (N2O),2001,kt,3.0941,E
+India,Burning - Crop residues,Emissions (N2O),2002,kt,3.0314,E
+India,Burning - Crop residues,Emissions (N2O),2003,kt,3.0498,E
+India,Burning - Crop residues,Emissions (N2O),2004,kt,3.0446,E
+India,Burning - Crop residues,Emissions (N2O),2005,kt,3.0877,E
+India,Burning - Crop residues,Emissions (N2O),2006,kt,3.1692,E
+India,Burning - Crop residues,Emissions (N2O),2007,kt,3.2637,E
+India,Burning - Crop residues,Emissions (N2O),2008,kt,3.3098,E
+India,Burning - Crop residues,Emissions (N2O),2009,kt,3.1916,E
+India,Burning - Crop residues,Emissions (N2O),2010,kt,3.2102,E
+India,Burning - Crop residues,Emissions (N2O),2011,kt,3.3758,E
+India,Burning - Crop residues,Emissions (N2O),2012,kt,3.3162,E
+India,Burning - Crop residues,Emissions (N2O),2013,kt,3.3381,E
+India,Burning - Crop residues,Emissions (N2O),2014,kt,3.4465,E
+India,Burning - Crop residues,Emissions (N2O),2015,kt,3.4196,E
+India,Burning - Crop residues,Emissions (N2O),2016,kt,3.4217,E
+India,Burning - Crop residues,Emissions (N2O),2017,kt,3.3842,E
+India,Burning - Crop residues,Emissions (N2O),2018,kt,3.4041,E
+India,Burning - Crop residues,Emissions (N2O),2019,kt,3.3621,E
+India,Burning - Crop residues,Emissions (N2O),2020,kt,3.5042,E
+India,Burning - Crop residues,Emissions (N2O),2021,kt,3.575,E
+India,Burning - Crop residues,Emissions (N2O),2022,kt,3.5614,E
+India,Burning - Crop residues,Emissions (N2O),2023,kt,3.7727,E
+India,Enteric Fermentation,Emissions (CH4),2001,kt,12401.625,E
+India,Enteric Fermentation,Emissions (CH4),2002,kt,12434.718,E
+India,Enteric Fermentation,Emissions (CH4),2003,kt,12488.9938,E
+India,Enteric Fermentation,Emissions (CH4),2004,kt,12714.268,E
+India,Enteric Fermentation,Emissions (CH4),2005,kt,12954.6768,E
+India,Enteric Fermentation,Emissions (CH4),2006,kt,13179.2112,E
+India,Enteric Fermentation,Emissions (CH4),2007,kt,13512.4962,E
+India,Enteric Fermentation,Emissions (CH4),2008,kt,13517.1118,E
+India,Enteric Fermentation,Emissions (CH4),2009,kt,13526.7202,E
+India,Enteric Fermentation,Emissions (CH4),2010,kt,13547.6537,E
+India,Enteric Fermentation,Emissions (CH4),2011,kt,13558.8582,E
+India,Enteric Fermentation,Emissions (CH4),2012,kt,13559.2553,E
+India,Enteric Fermentation,Emissions (CH4),2013,kt,13597.4419,E
+India,Enteric Fermentation,Emissions (CH4),2014,kt,13622.1646,E
+India,Enteric Fermentation,Emissions (CH4),2015,kt,13716.8005,E
+India,Enteric Fermentation,Emissions (CH4),2016,kt,13818.6235,E
+India,Enteric Fermentation,Emissions (CH4),2017,kt,13912.0769,E
+India,Enteric Fermentation,Emissions (CH4),2018,kt,14010.4506,E
+India,Enteric Fermentation,Emissions (CH4),2019,kt,14096.1802,E
+India,Enteric Fermentation,Emissions (CH4),2020,kt,14303.2921,E
+India,Enteric Fermentation,Emissions (CH4),2021,kt,14484.8867,E
+India,Enteric Fermentation,Emissions (CH4),2022,kt,14662.3184,E
+India,Enteric Fermentation,Emissions (CH4),2023,kt,14911.4427,E
+India,Manure Management,Emissions (CH4),2001,kt,1070.7222,E
+India,Manure Management,Emissions (CH4),2002,kt,1075.3063,E
+India,Manure Management,Emissions (CH4),2003,kt,1082.2476,E
+India,Manure Management,Emissions (CH4),2004,kt,1096.9671,E
+India,Manure Management,Emissions (CH4),2005,kt,1113.2429,E
+India,Manure Management,Emissions (CH4),2006,kt,1128.0618,E
+India,Manure Management,Emissions (CH4),2007,kt,1153.5127,E
+India,Manure Management,Emissions (CH4),2008,kt,1154.9739,E
+India,Manure Management,Emissions (CH4),2009,kt,1156.9254,E
+India,Manure Management,Emissions (CH4),2010,kt,1159.9868,E
+India,Manure Management,Emissions (CH4),2011,kt,1162.1108,E
+India,Manure Management,Emissions (CH4),2012,kt,1163.1535,E
+India,Manure Management,Emissions (CH4),2013,kt,1164.5692,E
+India,Manure Management,Emissions (CH4),2014,kt,1167.0083,E
+India,Manure Management,Emissions (CH4),2015,kt,1174.2658,E
+India,Manure Management,Emissions (CH4),2016,kt,1182.3016,E
+India,Manure Management,Emissions (CH4),2017,kt,1189.2541,E
+India,Manure Management,Emissions (CH4),2018,kt,1196.5091,E
+India,Manure Management,Emissions (CH4),2019,kt,1202.5883,E
+India,Manure Management,Emissions (CH4),2020,kt,1215.8537,E
+India,Manure Management,Emissions (CH4),2021,kt,1229.9566,E
+India,Manure Management,Emissions (CH4),2022,kt,1238.8492,E
+India,Manure Management,Emissions (CH4),2023,kt,1253.8337,E
+India,Manure Management,Emissions (N2O),2001,kt,12.0211,E
+India,Manure Management,Emissions (N2O),2002,kt,12.0935,E
+India,Manure Management,Emissions (N2O),2003,kt,12.1913,E
+India,Manure Management,Emissions (N2O),2004,kt,12.4297,E
+India,Manure Management,Emissions (N2O),2005,kt,12.6713,E
+India,Manure Management,Emissions (N2O),2006,kt,12.9366,E
+India,Manure Management,Emissions (N2O),2007,kt,13.2027,E
+India,Manure Management,Emissions (N2O),2008,kt,13.1883,E
+India,Manure Management,Emissions (N2O),2009,kt,13.1823,E
+India,Manure Management,Emissions (N2O),2010,kt,13.1808,E
+India,Manure Management,Emissions (N2O),2011,kt,13.165,E
+India,Manure Management,Emissions (N2O),2012,kt,13.1451,E
+India,Manure Management,Emissions (N2O),2013,kt,13.243,E
+India,Manure Management,Emissions (N2O),2014,kt,13.2592,E
+India,Manure Management,Emissions (N2O),2015,kt,13.3817,E
+India,Manure Management,Emissions (N2O),2016,kt,13.448,E
+India,Manure Management,Emissions (N2O),2017,kt,13.5163,E
+India,Manure Management,Emissions (N2O),2018,kt,13.6032,E
+India,Manure Management,Emissions (N2O),2019,kt,13.7187,E
+India,Manure Management,Emissions (N2O),2020,kt,13.9709,E
+India,Manure Management,Emissions (N2O),2021,kt,14.1831,E
+India,Manure Management,Emissions (N2O),2022,kt,14.4263,E
+India,Manure Management,Emissions (N2O),2023,kt,14.6996,E
+India,Manure left on Pasture,Emissions (N2O),2001,kt,187.4539,E
+India,Manure left on Pasture,Emissions (N2O),2002,kt,188.4173,E
+India,Manure left on Pasture,Emissions (N2O),2003,kt,189.945,E
+India,Manure left on Pasture,Emissions (N2O),2004,kt,193.9722,E
+India,Manure left on Pasture,Emissions (N2O),2005,kt,198.3201,E
+India,Manure left on Pasture,Emissions (N2O),2006,kt,202.3628,E
+India,Manure left on Pasture,Emissions (N2O),2007,kt,208.8717,E
+India,Manure left on Pasture,Emissions (N2O),2008,kt,208.8809,E
+India,Manure left on Pasture,Emissions (N2O),2009,kt,209.0334,E
+India,Manure left on Pasture,Emissions (N2O),2010,kt,209.4601,E
+India,Manure left on Pasture,Emissions (N2O),2011,kt,209.6042,E
+India,Manure left on Pasture,Emissions (N2O),2012,kt,209.5339,E
+India,Manure left on Pasture,Emissions (N2O),2013,kt,212.1674,E
+India,Manure left on Pasture,Emissions (N2O),2014,kt,213.4793,E
+India,Manure left on Pasture,Emissions (N2O),2015,kt,215.7322,E
+India,Manure left on Pasture,Emissions (N2O),2016,kt,218.1313,E
+India,Manure left on Pasture,Emissions (N2O),2017,kt,220.4016,E
+India,Manure left on Pasture,Emissions (N2O),2018,kt,222.8404,E
+India,Manure left on Pasture,Emissions (N2O),2019,kt,225.09,E
+India,Manure left on Pasture,Emissions (N2O),2020,kt,231.7034,E
+India,Manure left on Pasture,Emissions (N2O),2021,kt,237.3347,E
+India,Manure left on Pasture,Emissions (N2O),2022,kt,245.1642,E
+India,Manure left on Pasture,Emissions (N2O),2023,kt,255.042,E
+India,Manure applied to Soils,Emissions (N2O),2001,kt,43.7473,E
+India,Manure applied to Soils,Emissions (N2O),2002,kt,44.0357,E
+India,Manure applied to Soils,Emissions (N2O),2003,kt,44.4669,E
+India,Manure applied to Soils,Emissions (N2O),2004,kt,45.3799,E
+India,Manure applied to Soils,Emissions (N2O),2005,kt,46.338,E
+India,Manure applied to Soils,Emissions (N2O),2006,kt,47.2888,E
+India,Manure applied to Soils,Emissions (N2O),2007,kt,48.6134,E
+India,Manure applied to Soils,Emissions (N2O),2008,kt,48.6856,E
+India,Manure applied to Soils,Emissions (N2O),2009,kt,48.7974,E
+India,Manure applied to Soils,Emissions (N2O),2010,kt,48.9614,E
+India,Manure applied to Soils,Emissions (N2O),2011,kt,49.0482,E
+India,Manure applied to Soils,Emissions (N2O),2012,kt,49.1054,E
+India,Manure applied to Soils,Emissions (N2O),2013,kt,49.4371,E
+India,Manure applied to Soils,Emissions (N2O),2014,kt,49.6236,E
+India,Manure applied to Soils,Emissions (N2O),2015,kt,50.1543,E
+India,Manure applied to Soils,Emissions (N2O),2016,kt,50.5978,E
+India,Manure applied to Soils,Emissions (N2O),2017,kt,51.0262,E
+India,Manure applied to Soils,Emissions (N2O),2018,kt,51.5263,E
+India,Manure applied to Soils,Emissions (N2O),2019,kt,52.0644,E
+India,Manure applied to Soils,Emissions (N2O),2020,kt,53.176,E
+India,Manure applied to Soils,Emissions (N2O),2021,kt,54.0681,E
+India,Manure applied to Soils,Emissions (N2O),2022,kt,54.9109,E
+India,Manure applied to Soils,Emissions (N2O),2023,kt,56.0653,E
+India,Synthetic Fertilizers,Emissions (N2O),2001,kt,235.494,E
+India,Synthetic Fertilizers,Emissions (N2O),2002,kt,217.9839,E
+India,Synthetic Fertilizers,Emissions (N2O),2003,kt,230.6569,E
+India,Synthetic Fertilizers,Emissions (N2O),2004,kt,243.8758,E
+India,Synthetic Fertilizers,Emissions (N2O),2005,kt,264.93,E
+India,Synthetic Fertilizers,Emissions (N2O),2006,kt,286.5209,E
+India,Synthetic Fertilizers,Emissions (N2O),2007,kt,300.1964,E
+India,Synthetic Fertilizers,Emissions (N2O),2008,kt,309.4859,E
+India,Synthetic Fertilizers,Emissions (N2O),2009,kt,323.9475,E
+India,Synthetic Fertilizers,Emissions (N2O),2010,kt,342.5261,E
+India,Synthetic Fertilizers,Emissions (N2O),2011,kt,361.617,E
+India,Synthetic Fertilizers,Emissions (N2O),2012,kt,350.2352,E
+India,Synthetic Fertilizers,Emissions (N2O),2013,kt,348.761,E
+India,Synthetic Fertilizers,Emissions (N2O),2014,kt,352.9149,E
+India,Synthetic Fertilizers,Emissions (N2O),2015,kt,361.7161,E
+India,Synthetic Fertilizers,Emissions (N2O),2016,kt,348.4549,E
+India,Synthetic Fertilizers,Emissions (N2O),2017,kt,353.0898,E
+India,Synthetic Fertilizers,Emissions (N2O),2018,kt,367.0443,E
+India,Synthetic Fertilizers,Emissions (N2O),2019,kt,392.7733,E
+India,Synthetic Fertilizers,Emissions (N2O),2020,kt,424.8404,E
+India,Synthetic Fertilizers,Emissions (N2O),2021,kt,404.7334,E
+India,Synthetic Fertilizers,Emissions (N2O),2022,kt,420.7247,E
+India,Synthetic Fertilizers,Emissions (N2O),2023,kt,425.9308,E
+India,Drained organic soils (N2O),Emissions (N2O),2001,kt,0.7711,E
+India,Drained organic soils (N2O),Emissions (N2O),2002,kt,0.7704,E
+India,Drained organic soils (N2O),Emissions (N2O),2003,kt,0.7692,E
+India,Drained organic soils (N2O),Emissions (N2O),2004,kt,0.7684,E
+India,Drained organic soils (N2O),Emissions (N2O),2005,kt,0.7661,E
+India,Drained organic soils (N2O),Emissions (N2O),2006,kt,0.7659,E
+India,Drained organic soils (N2O),Emissions (N2O),2007,kt,0.7657,E
+India,Drained organic soils (N2O),Emissions (N2O),2008,kt,0.7653,E
+India,Drained organic soils (N2O),Emissions (N2O),2009,kt,0.7657,E
+India,Drained organic soils (N2O),Emissions (N2O),2010,kt,0.7654,E
+India,Drained organic soils (N2O),Emissions (N2O),2011,kt,0.7651,E
+India,Drained organic soils (N2O),Emissions (N2O),2012,kt,0.7648,E
+India,Drained organic soils (N2O),Emissions (N2O),2013,kt,0.7647,E
+India,Drained organic soils (N2O),Emissions (N2O),2014,kt,0.7639,E
+India,Drained organic soils (N2O),Emissions (N2O),2015,kt,0.7638,E
+India,Drained organic soils (N2O),Emissions (N2O),2016,kt,0.7627,E
+India,Drained organic soils (N2O),Emissions (N2O),2017,kt,0.7627,E
+India,Drained organic soils (N2O),Emissions (N2O),2018,kt,0.7627,E
+India,Drained organic soils (N2O),Emissions (N2O),2019,kt,0.7567,E
+India,Drained organic soils (N2O),Emissions (N2O),2020,kt,0.7561,E
+India,Drained organic soils (N2O),Emissions (N2O),2021,kt,0.756,E
+India,Drained organic soils (N2O),Emissions (N2O),2022,kt,0.7557,E
+India,Drained organic soils (N2O),Emissions (N2O),2023,kt,0.756,E
+India,Farm gate,Emissions (CH4),2001,kt,18308.144,E
+India,Farm gate,Emissions (CH4),2002,kt,18098.8444,E
+India,Farm gate,Emissions (CH4),2003,kt,18169.1147,E
+India,Farm gate,Emissions (CH4),2004,kt,18344.9776,E
+India,Farm gate,Emissions (CH4),2005,kt,18718.7332,E
+India,Farm gate,Emissions (CH4),2006,kt,19073.9391,E
+India,Farm gate,Emissions (CH4),2007,kt,19411.6129,E
+India,Farm gate,Emissions (CH4),2008,kt,19585.2264,E
+India,Farm gate,Emissions (CH4),2009,kt,19289.8926,E
+India,Farm gate,Emissions (CH4),2010,kt,19310.5381,E
+India,Farm gate,Emissions (CH4),2011,kt,19606.5839,E
+India,Farm gate,Emissions (CH4),2012,kt,19381.7865,E
+India,Farm gate,Emissions (CH4),2013,kt,19469.2773,E
+India,Farm gate,Emissions (CH4),2014,kt,19631.1533,E
+India,Farm gate,Emissions (CH4),2015,kt,19667.3705,E
+India,Farm gate,Emissions (CH4),2016,kt,19753.801,E
+India,Farm gate,Emissions (CH4),2017,kt,19833.2954,E
+India,Farm gate,Emissions (CH4),2018,kt,20034.931,E
+India,Farm gate,Emissions (CH4),2019,kt,19997.0024,E
+India,Farm gate,Emissions (CH4),2020,kt,20411.2349,E
+India,Farm gate,Emissions (CH4),2021,kt,20770.0083,E
+India,Farm gate,Emissions (CH4),2022,kt,20867.0677,E
+India,Farm gate,Emissions (CH4),2023,kt,21402.6607,E
+India,Farm gate,Emissions (N2O),2001,kt,552.1711,E
+India,Farm gate,Emissions (N2O),2002,kt,530.3942,E
+India,Farm gate,Emissions (N2O),2003,kt,549.6748,E
+India,Farm gate,Emissions (N2O),2004,kt,567.3733,E
+India,Farm gate,Emissions (N2O),2005,kt,595.0247,E
+India,Farm gate,Emissions (N2O),2006,kt,633.5947,E
+India,Farm gate,Emissions (N2O),2007,kt,650.4413,E
+India,Farm gate,Emissions (N2O),2008,kt,660.9503,E
+India,Farm gate,Emissions (N2O),2009,kt,673.5101,E
+India,Farm gate,Emissions (N2O),2010,kt,695.3636,E
+India,Farm gate,Emissions (N2O),2011,kt,720.2969,E
+India,Farm gate,Emissions (N2O),2012,kt,709.5655,E
+India,Farm gate,Emissions (N2O),2013,kt,721.2989,E
+India,Farm gate,Emissions (N2O),2014,kt,728.7083,E
+India,Farm gate,Emissions (N2O),2015,kt,726.6132,E
+India,Farm gate,Emissions (N2O),2016,kt,720.0947,E
+India,Farm gate,Emissions (N2O),2017,kt,729.2347,E
+India,Farm gate,Emissions (N2O),2018,kt,748.7715,E
+India,Farm gate,Emissions (N2O),2019,kt,777.1621,E
+India,Farm gate,Emissions (N2O),2020,kt,821.2382,E
+India,Farm gate,Emissions (N2O),2021,kt,811.68,E
+India,Farm gate,Emissions (N2O),2022,kt,835.801,E
+India,Farm gate,Emissions (N2O),2023,kt,856.4979,E
+India,IPCC Agriculture,Emissions (CH4),2001,kt,18306.7157,E
+India,IPCC Agriculture,Emissions (CH4),2002,kt,18097.3034,E
+India,IPCC Agriculture,Emissions (CH4),2003,kt,18167.075,E
+India,IPCC Agriculture,Emissions (CH4),2004,kt,18342.8662,E
+India,IPCC Agriculture,Emissions (CH4),2005,kt,18717.7005,E
+India,IPCC Agriculture,Emissions (CH4),2006,kt,19071.3911,E
+India,IPCC Agriculture,Emissions (CH4),2007,kt,19409.9483,E
+India,IPCC Agriculture,Emissions (CH4),2008,kt,19583.2086,E
+India,IPCC Agriculture,Emissions (CH4),2009,kt,19287.7008,E
+India,IPCC Agriculture,Emissions (CH4),2010,kt,19308.2128,E
+India,IPCC Agriculture,Emissions (CH4),2011,kt,19604.7693,E
+India,IPCC Agriculture,Emissions (CH4),2012,kt,19379.4296,E
+India,IPCC Agriculture,Emissions (CH4),2013,kt,19465.1299,E
+India,IPCC Agriculture,Emissions (CH4),2014,kt,19626.8731,E
+India,IPCC Agriculture,Emissions (CH4),2015,kt,19665.2179,E
+India,IPCC Agriculture,Emissions (CH4),2016,kt,19751.3983,E
+India,IPCC Agriculture,Emissions (CH4),2017,kt,19830.8577,E
+India,IPCC Agriculture,Emissions (CH4),2018,kt,20032.4281,E
+India,IPCC Agriculture,Emissions (CH4),2019,kt,19994.2777,E
+India,IPCC Agriculture,Emissions (CH4),2020,kt,20408.6218,E
+India,IPCC Agriculture,Emissions (CH4),2021,kt,20767.2937,E
+India,IPCC Agriculture,Emissions (CH4),2022,kt,20864.2786,E
+India,IPCC Agriculture,Emissions (CH4),2023,kt,21399.8609,E
+India,IPCC Agriculture,Emissions (N2O),2001,kt,551.1836,E
+India,IPCC Agriculture,Emissions (N2O),2002,kt,529.3996,E
+India,IPCC Agriculture,Emissions (N2O),2003,kt,548.6226,E
+India,IPCC Agriculture,Emissions (N2O),2004,kt,566.2688,E
+India,IPCC Agriculture,Emissions (N2O),2005,kt,593.9988,E
+India,IPCC Agriculture,Emissions (N2O),2006,kt,622.721,E
+India,IPCC Agriculture,Emissions (N2O),2007,kt,648.5997,E
+India,IPCC Agriculture,Emissions (N2O),2008,kt,658.9581,E
+India,IPCC Agriculture,Emissions (N2O),2009,kt,671.3095,E
+India,IPCC Agriculture,Emissions (N2O),2010,kt,693.0451,E
+India,IPCC Agriculture,Emissions (N2O),2011,kt,717.9269,E
+India,IPCC Agriculture,Emissions (N2O),2012,kt,706.9915,E
+India,IPCC Agriculture,Emissions (N2O),2013,kt,707.8549,E
+India,IPCC Agriculture,Emissions (N2O),2014,kt,715.044,E
+India,IPCC Agriculture,Emissions (N2O),2015,kt,723.7396,E
+India,IPCC Agriculture,Emissions (N2O),2016,kt,717.1203,E
+India,IPCC Agriculture,Emissions (N2O),2017,kt,726.1529,E
+India,IPCC Agriculture,Emissions (N2O),2018,kt,745.6809,E
+India,IPCC Agriculture,Emissions (N2O),2019,kt,773.8796,E
+India,IPCC Agriculture,Emissions (N2O),2020,kt,818.1494,E
+India,IPCC Agriculture,Emissions (N2O),2021,kt,808.3663,E
+India,IPCC Agriculture,Emissions (N2O),2022,kt,832.6809,E
+India,IPCC Agriculture,Emissions (N2O),2023,kt,853.1536,E
+Spain,Crop Residues,Emissions (N2O),2001,kt,4.1293,E
+Spain,Crop Residues,Emissions (N2O),2002,kt,4.9582,E
+Spain,Crop Residues,Emissions (N2O),2003,kt,4.874,E
+Spain,Crop Residues,Emissions (N2O),2004,kt,5.5585,E
+Spain,Crop Residues,Emissions (N2O),2005,kt,3.4082,E
+Spain,Crop Residues,Emissions (N2O),2006,kt,4.4034,E
+Spain,Crop Residues,Emissions (N2O),2007,kt,5.4939,E
+Spain,Crop Residues,Emissions (N2O),2008,kt,5.425,E
+Spain,Crop Residues,Emissions (N2O),2009,kt,4.1097,E
+Spain,Crop Residues,Emissions (N2O),2010,kt,4.5255,E
+Spain,Crop Residues,Emissions (N2O),2011,kt,4.9156,E
+Spain,Crop Residues,Emissions (N2O),2012,kt,3.9677,E
+Spain,Crop Residues,Emissions (N2O),2013,kt,5.5343,E
+Spain,Crop Residues,Emissions (N2O),2014,kt,4.5577,E
+Spain,Crop Residues,Emissions (N2O),2015,kt,4.4557,E
+Spain,Crop Residues,Emissions (N2O),2016,kt,5.2844,E
+Spain,Crop Residues,Emissions (N2O),2017,kt,3.7789,E
+Spain,Crop Residues,Emissions (N2O),2018,kt,5.4747,E
+Spain,Crop Residues,Emissions (N2O),2019,kt,4.493,E
+Spain,Crop Residues,Emissions (N2O),2020,kt,5.843,E
+Spain,Crop Residues,Emissions (N2O),2021,kt,5.4648,E
+Spain,Crop Residues,Emissions (N2O),2022,kt,4.2463,E
+Spain,Crop Residues,Emissions (N2O),2023,kt,2.8107,E
+Spain,Rice Cultivation,Emissions (CH4),2001,kt,58.2594,E
+Spain,Rice Cultivation,Emissions (CH4),2002,kt,57.1879,E
+Spain,Rice Cultivation,Emissions (CH4),2003,kt,59.22,E
+Spain,Rice Cultivation,Emissions (CH4),2004,kt,61.8065,E
+Spain,Rice Cultivation,Emissions (CH4),2005,kt,60.0516,E
+Spain,Rice Cultivation,Emissions (CH4),2006,kt,53.6936,E
+Spain,Rice Cultivation,Emissions (CH4),2007,kt,51.1888,E
+Spain,Rice Cultivation,Emissions (CH4),2008,kt,48.4344,E
+Spain,Rice Cultivation,Emissions (CH4),2009,kt,60.1272,E
+Spain,Rice Cultivation,Emissions (CH4),2010,kt,61.5807,E
+Spain,Rice Cultivation,Emissions (CH4),2011,kt,61.6735,E
+Spain,Rice Cultivation,Emissions (CH4),2012,kt,56.8608,E
+Spain,Rice Cultivation,Emissions (CH4),2013,kt,56.448,E
+Spain,Rice Cultivation,Emissions (CH4),2014,kt,55.6512,E
+Spain,Rice Cultivation,Emissions (CH4),2015,kt,55.0822,E
+Spain,Rice Cultivation,Emissions (CH4),2016,kt,55.0731,E
+Spain,Rice Cultivation,Emissions (CH4),2017,kt,54.2324,E
+Spain,Rice Cultivation,Emissions (CH4),2018,kt,52.925,E
+Spain,Rice Cultivation,Emissions (CH4),2019,kt,52.0985,E
+Spain,Rice Cultivation,Emissions (CH4),2020,kt,51.4382,E
+Spain,Rice Cultivation,Emissions (CH4),2021,kt,42.6787,E
+Spain,Rice Cultivation,Emissions (CH4),2022,kt,28.2442,E
+Spain,Rice Cultivation,Emissions (CH4),2023,kt,27.7805,E
+Spain,Burning - Crop residues,Emissions (CH4),2001,kt,3.9083,E
+Spain,Burning - Crop residues,Emissions (CH4),2002,kt,4.0251,E
+Spain,Burning - Crop residues,Emissions (CH4),2003,kt,3.7958,E
+Spain,Burning - Crop residues,Emissions (CH4),2004,kt,3.8285,E
+Spain,Burning - Crop residues,Emissions (CH4),2005,kt,3.7527,E
+Spain,Burning - Crop residues,Emissions (CH4),2006,kt,3.1624,E
+Spain,Burning - Crop residues,Emissions (CH4),2007,kt,3.0731,E
+Spain,Burning - Crop residues,Emissions (CH4),2008,kt,3.3641,E
+Spain,Burning - Crop residues,Emissions (CH4),2009,kt,3.0339,E
+Spain,Burning - Crop residues,Emissions (CH4),2010,kt,3.1358,E
+Spain,Burning - Crop residues,Emissions (CH4),2011,kt,3.333,E
+Spain,Burning - Crop residues,Emissions (CH4),2012,kt,3.5849,E
+Spain,Burning - Crop residues,Emissions (CH4),2013,kt,3.6555,E
+Spain,Burning - Crop residues,Emissions (CH4),2014,kt,3.6389,E
+Spain,Burning - Crop residues,Emissions (CH4),2015,kt,3.5881,E
+Spain,Burning - Crop residues,Emissions (CH4),2016,kt,3.5697,E
+Spain,Burning - Crop residues,Emissions (CH4),2017,kt,3.3244,E
+Spain,Burning - Crop residues,Emissions (CH4),2018,kt,3.2551,E
+Spain,Burning - Crop residues,Emissions (CH4),2019,kt,3.1906,E
+Spain,Burning - Crop residues,Emissions (CH4),2020,kt,3.1476,E
+Spain,Burning - Crop residues,Emissions (CH4),2021,kt,3.3918,E
+Spain,Burning - Crop residues,Emissions (CH4),2022,kt,3.2783,E
+Spain,Burning - Crop residues,Emissions (CH4),2023,kt,2.844,E
+Spain,Burning - Crop residues,Emissions (N2O),2001,kt,0.1013,E
+Spain,Burning - Crop residues,Emissions (N2O),2002,kt,0.1044,E
+Spain,Burning - Crop residues,Emissions (N2O),2003,kt,0.0984,E
+Spain,Burning - Crop residues,Emissions (N2O),2004,kt,0.0993,E
+Spain,Burning - Crop residues,Emissions (N2O),2005,kt,0.0973,E
+Spain,Burning - Crop residues,Emissions (N2O),2006,kt,0.082,E
+Spain,Burning - Crop residues,Emissions (N2O),2007,kt,0.0797,E
+Spain,Burning - Crop residues,Emissions (N2O),2008,kt,0.0872,E
+Spain,Burning - Crop residues,Emissions (N2O),2009,kt,0.0787,E
+Spain,Burning - Crop residues,Emissions (N2O),2010,kt,0.0813,E
+Spain,Burning - Crop residues,Emissions (N2O),2011,kt,0.0864,E
+Spain,Burning - Crop residues,Emissions (N2O),2012,kt,0.0929,E
+Spain,Burning - Crop residues,Emissions (N2O),2013,kt,0.0948,E
+Spain,Burning - Crop residues,Emissions (N2O),2014,kt,0.0943,E
+Spain,Burning - Crop residues,Emissions (N2O),2015,kt,0.093,E
+Spain,Burning - Crop residues,Emissions (N2O),2016,kt,0.0925,E
+Spain,Burning - Crop residues,Emissions (N2O),2017,kt,0.0862,E
+Spain,Burning - Crop residues,Emissions (N2O),2018,kt,0.0844,E
+Spain,Burning - Crop residues,Emissions (N2O),2019,kt,0.0827,E
+Spain,Burning - Crop residues,Emissions (N2O),2020,kt,0.0816,E
+Spain,Burning - Crop residues,Emissions (N2O),2021,kt,0.0879,E
+Spain,Burning - Crop residues,Emissions (N2O),2022,kt,0.085,E
+Spain,Burning - Crop residues,Emissions (N2O),2023,kt,0.0737,E
+Spain,Enteric Fermentation,Emissions (CH4),2001,kt,685.9699,E
+Spain,Enteric Fermentation,Emissions (CH4),2002,kt,686.28,E
+Spain,Enteric Fermentation,Emissions (CH4),2003,kt,686.8919,E
+Spain,Enteric Fermentation,Emissions (CH4),2004,kt,684.211,E
+Spain,Enteric Fermentation,Emissions (CH4),2005,kt,669.8209,E
+Spain,Enteric Fermentation,Emissions (CH4),2006,kt,649.6887,E
+Spain,Enteric Fermentation,Emissions (CH4),2007,kt,671.5146,E
+Spain,Enteric Fermentation,Emissions (CH4),2008,kt,617.786,E
+Spain,Enteric Fermentation,Emissions (CH4),2009,kt,618.8637,E
+Spain,Enteric Fermentation,Emissions (CH4),2010,kt,604.4865,E
+Spain,Enteric Fermentation,Emissions (CH4),2011,kt,580.4548,E
+Spain,Enteric Fermentation,Emissions (CH4),2012,kt,569.7475,E
+Spain,Enteric Fermentation,Emissions (CH4),2013,kt,563.3926,E
+Spain,Enteric Fermentation,Emissions (CH4),2014,kt,581.0009,E
+Spain,Enteric Fermentation,Emissions (CH4),2015,kt,601.075,E
+Spain,Enteric Fermentation,Emissions (CH4),2016,kt,600.8958,E
+Spain,Enteric Fermentation,Emissions (CH4),2017,kt,608.112,E
+Spain,Enteric Fermentation,Emissions (CH4),2018,kt,613.6596,E
+Spain,Enteric Fermentation,Emissions (CH4),2019,kt,615.6748,E
+Spain,Enteric Fermentation,Emissions (CH4),2020,kt,619.5723,E
+Spain,Enteric Fermentation,Emissions (CH4),2021,kt,615.5295,E
+Spain,Enteric Fermentation,Emissions (CH4),2022,kt,602.6529,E
+Spain,Enteric Fermentation,Emissions (CH4),2023,kt,583.9381,E
+Spain,Manure Management,Emissions (CH4),2001,kt,258.7143,E
+Spain,Manure Management,Emissions (CH4),2002,kt,268.9675,E
+Spain,Manure Management,Emissions (CH4),2003,kt,273.0649,E
+Spain,Manure Management,Emissions (CH4),2004,kt,279.5687,E
+Spain,Manure Management,Emissions (CH4),2005,kt,276.8664,E
+Spain,Manure Management,Emissions (CH4),2006,kt,283.3535,E
+Spain,Manure Management,Emissions (CH4),2007,kt,285.7323,E
+Spain,Manure Management,Emissions (CH4),2008,kt,279.2138,E
+Spain,Manure Management,Emissions (CH4),2009,kt,281.5768,E
+Spain,Manure Management,Emissions (CH4),2010,kt,276.063,E
+Spain,Manure Management,Emissions (CH4),2011,kt,273.2069,E
+Spain,Manure Management,Emissions (CH4),2012,kt,269.0129,E
+Spain,Manure Management,Emissions (CH4),2013,kt,270.6925,E
+Spain,Manure Management,Emissions (CH4),2014,kt,281.8451,E
+Spain,Manure Management,Emissions (CH4),2015,kt,296.9481,E
+Spain,Manure Management,Emissions (CH4),2016,kt,303.578,E
+Spain,Manure Management,Emissions (CH4),2017,kt,309.3012,E
+Spain,Manure Management,Emissions (CH4),2018,kt,317.5106,E
+Spain,Manure Management,Emissions (CH4),2019,kt,321.4781,E
+Spain,Manure Management,Emissions (CH4),2020,kt,334.8954,E
+Spain,Manure Management,Emissions (CH4),2021,kt,345.5974,E
+Spain,Manure Management,Emissions (CH4),2022,kt,341.7405,E
+Spain,Manure Management,Emissions (CH4),2023,kt,338.0116,E
+Spain,Manure Management,Emissions (N2O),2001,kt,6.4388,E
+Spain,Manure Management,Emissions (N2O),2002,kt,6.563,E
+Spain,Manure Management,Emissions (N2O),2003,kt,6.6104,E
+Spain,Manure Management,Emissions (N2O),2004,kt,6.6845,E
+Spain,Manure Management,Emissions (N2O),2005,kt,6.5725,E
+Spain,Manure Management,Emissions (N2O),2006,kt,6.5341,E
+Spain,Manure Management,Emissions (N2O),2007,kt,6.6942,E
+Spain,Manure Management,Emissions (N2O),2008,kt,6.3813,E
+Spain,Manure Management,Emissions (N2O),2009,kt,6.4324,E
+Spain,Manure Management,Emissions (N2O),2010,kt,6.363,E
+Spain,Manure Management,Emissions (N2O),2011,kt,6.2509,E
+Spain,Manure Management,Emissions (N2O),2012,kt,6.1825,E
+Spain,Manure Management,Emissions (N2O),2013,kt,6.1834,E
+Spain,Manure Management,Emissions (N2O),2014,kt,6.4224,E
+Spain,Manure Management,Emissions (N2O),2015,kt,6.6671,E
+Spain,Manure Management,Emissions (N2O),2016,kt,6.7567,E
+Spain,Manure Management,Emissions (N2O),2017,kt,6.8701,E
+Spain,Manure Management,Emissions (N2O),2018,kt,7.0302,E
+Spain,Manure Management,Emissions (N2O),2019,kt,7.1031,E
+Spain,Manure Management,Emissions (N2O),2020,kt,7.2801,E
+Spain,Manure Management,Emissions (N2O),2021,kt,7.3793,E
+Spain,Manure Management,Emissions (N2O),2022,kt,7.2894,E
+Spain,Manure Management,Emissions (N2O),2023,kt,7.1821,E
+Spain,Manure left on Pasture,Emissions (N2O),2001,kt,12.7478,E
+Spain,Manure left on Pasture,Emissions (N2O),2002,kt,12.6769,E
+Spain,Manure left on Pasture,Emissions (N2O),2003,kt,12.6628,E
+Spain,Manure left on Pasture,Emissions (N2O),2004,kt,12.4201,E
+Spain,Manure left on Pasture,Emissions (N2O),2005,kt,12.2772,E
+Spain,Manure left on Pasture,Emissions (N2O),2006,kt,12.0289,E
+Spain,Manure left on Pasture,Emissions (N2O),2007,kt,12.1843,E
+Spain,Manure left on Pasture,Emissions (N2O),2008,kt,11.1915,E
+Spain,Manure left on Pasture,Emissions (N2O),2009,kt,11.1518,E
+Spain,Manure left on Pasture,Emissions (N2O),2010,kt,10.7872,E
+Spain,Manure left on Pasture,Emissions (N2O),2011,kt,10.1528,E
+Spain,Manure left on Pasture,Emissions (N2O),2012,kt,9.8746,E
+Spain,Manure left on Pasture,Emissions (N2O),2013,kt,9.7345,E
+Spain,Manure left on Pasture,Emissions (N2O),2014,kt,9.8031,E
+Spain,Manure left on Pasture,Emissions (N2O),2015,kt,10.359,E
+Spain,Manure left on Pasture,Emissions (N2O),2016,kt,10.2631,E
+Spain,Manure left on Pasture,Emissions (N2O),2017,kt,10.3618,E
+Spain,Manure left on Pasture,Emissions (N2O),2018,kt,10.2013,E
+Spain,Manure left on Pasture,Emissions (N2O),2019,kt,10.106,E
+Spain,Manure left on Pasture,Emissions (N2O),2020,kt,10.1155,E
+Spain,Manure left on Pasture,Emissions (N2O),2021,kt,9.9553,E
+Spain,Manure left on Pasture,Emissions (N2O),2022,kt,9.6565,E
+Spain,Manure left on Pasture,Emissions (N2O),2023,kt,9.2381,E
+Spain,Manure applied to Soils,Emissions (N2O),2001,kt,11.2781,E
+Spain,Manure applied to Soils,Emissions (N2O),2002,kt,11.5225,E
+Spain,Manure applied to Soils,Emissions (N2O),2003,kt,11.6199,E
+Spain,Manure applied to Soils,Emissions (N2O),2004,kt,11.7805,E
+Spain,Manure applied to Soils,Emissions (N2O),2005,kt,11.6225,E
+Spain,Manure applied to Soils,Emissions (N2O),2006,kt,11.6459,E
+Spain,Manure applied to Soils,Emissions (N2O),2007,kt,11.8633,E
+Spain,Manure applied to Soils,Emissions (N2O),2008,kt,11.3917,E
+Spain,Manure applied to Soils,Emissions (N2O),2009,kt,11.4999,E
+Spain,Manure applied to Soils,Emissions (N2O),2010,kt,11.4327,E
+Spain,Manure applied to Soils,Emissions (N2O),2011,kt,11.2566,E
+Spain,Manure applied to Soils,Emissions (N2O),2012,kt,11.1288,E
+Spain,Manure applied to Soils,Emissions (N2O),2013,kt,11.1446,E
+Spain,Manure applied to Soils,Emissions (N2O),2014,kt,11.5453,E
+Spain,Manure applied to Soils,Emissions (N2O),2015,kt,12.0259,E
+Spain,Manure applied to Soils,Emissions (N2O),2016,kt,12.2047,E
+Spain,Manure applied to Soils,Emissions (N2O),2017,kt,12.4558,E
+Spain,Manure applied to Soils,Emissions (N2O),2018,kt,12.7126,E
+Spain,Manure applied to Soils,Emissions (N2O),2019,kt,12.8428,E
+Spain,Manure applied to Soils,Emissions (N2O),2020,kt,13.2032,E
+Spain,Manure applied to Soils,Emissions (N2O),2021,kt,13.3933,E
+Spain,Manure applied to Soils,Emissions (N2O),2022,kt,13.2416,E
+Spain,Manure applied to Soils,Emissions (N2O),2023,kt,13.0853,E
+Spain,Synthetic Fertilizers,Emissions (N2O),2001,kt,23.1264,E
+Spain,Synthetic Fertilizers,Emissions (N2O),2002,kt,21.3742,E
+Spain,Synthetic Fertilizers,Emissions (N2O),2003,kt,24.9567,E
+Spain,Synthetic Fertilizers,Emissions (N2O),2004,kt,22.3403,E
+Spain,Synthetic Fertilizers,Emissions (N2O),2005,kt,19.2341,E
+Spain,Synthetic Fertilizers,Emissions (N2O),2006,kt,20.1923,E
+Spain,Synthetic Fertilizers,Emissions (N2O),2007,kt,20.527,E
+Spain,Synthetic Fertilizers,Emissions (N2O),2008,kt,15.4028,E
+Spain,Synthetic Fertilizers,Emissions (N2O),2009,kt,16.263,E
+Spain,Synthetic Fertilizers,Emissions (N2O),2010,kt,19.595,E
+Spain,Synthetic Fertilizers,Emissions (N2O),2011,kt,17.6295,E
+Spain,Synthetic Fertilizers,Emissions (N2O),2012,kt,17.561,E
+Spain,Synthetic Fertilizers,Emissions (N2O),2013,kt,20.0199,E
+Spain,Synthetic Fertilizers,Emissions (N2O),2014,kt,22.943,E
+Spain,Synthetic Fertilizers,Emissions (N2O),2015,kt,22.2394,E
+Spain,Synthetic Fertilizers,Emissions (N2O),2016,kt,20.4499,E
+Spain,Synthetic Fertilizers,Emissions (N2O),2017,kt,22.473,E
+Spain,Synthetic Fertilizers,Emissions (N2O),2018,kt,21.5188,E
+Spain,Synthetic Fertilizers,Emissions (N2O),2019,kt,21.0557,E
+Spain,Synthetic Fertilizers,Emissions (N2O),2020,kt,22.0561,E
+Spain,Synthetic Fertilizers,Emissions (N2O),2021,kt,21.4417,E
+Spain,Synthetic Fertilizers,Emissions (N2O),2022,kt,15.4926,E
+Spain,Synthetic Fertilizers,Emissions (N2O),2023,kt,16.0952,E
+Spain,Drained organic soils (N2O),Emissions (N2O),2001,kt,0.2573,E
+Spain,Drained organic soils (N2O),Emissions (N2O),2002,kt,0.2765,E
+Spain,Drained organic soils (N2O),Emissions (N2O),2003,kt,0.2769,E
+Spain,Drained organic soils (N2O),Emissions (N2O),2004,kt,0.2806,E
+Spain,Drained organic soils (N2O),Emissions (N2O),2005,kt,0.2799,E
+Spain,Drained organic soils (N2O),Emissions (N2O),2006,kt,0.2792,E
+Spain,Drained organic soils (N2O),Emissions (N2O),2007,kt,0.2749,E
+Spain,Drained organic soils (N2O),Emissions (N2O),2008,kt,0.2749,E
+Spain,Drained organic soils (N2O),Emissions (N2O),2009,kt,0.2729,E
+Spain,Drained organic soils (N2O),Emissions (N2O),2010,kt,0.2728,E
+Spain,Drained organic soils (N2O),Emissions (N2O),2011,kt,0.2728,E
+Spain,Drained organic soils (N2O),Emissions (N2O),2012,kt,0.272,E
+Spain,Drained organic soils (N2O),Emissions (N2O),2013,kt,0.272,E
+Spain,Drained organic soils (N2O),Emissions (N2O),2014,kt,0.2716,E
+Spain,Drained organic soils (N2O),Emissions (N2O),2015,kt,0.2716,E
+Spain,Drained organic soils (N2O),Emissions (N2O),2016,kt,0.271,E
+Spain,Drained organic soils (N2O),Emissions (N2O),2017,kt,0.2664,E
+Spain,Drained organic soils (N2O),Emissions (N2O),2018,kt,0.2639,E
+Spain,Drained organic soils (N2O),Emissions (N2O),2019,kt,0.274,E
+Spain,Drained organic soils (N2O),Emissions (N2O),2020,kt,0.274,E
+Spain,Drained organic soils (N2O),Emissions (N2O),2021,kt,0.2739,E
+Spain,Drained organic soils (N2O),Emissions (N2O),2022,kt,0.2739,E
+Spain,Drained organic soils (N2O),Emissions (N2O),2023,kt,0.2739,E
+Spain,Farm gate,Emissions (CH4),2001,kt,1007.8097,E
+Spain,Farm gate,Emissions (CH4),2002,kt,1017.3197,E
+Spain,Farm gate,Emissions (CH4),2003,kt,1024.5534,E
+Spain,Farm gate,Emissions (CH4),2004,kt,1030.8995,E
+Spain,Farm gate,Emissions (CH4),2005,kt,1012.6141,E
+Spain,Farm gate,Emissions (CH4),2006,kt,991.2396,E
+Spain,Farm gate,Emissions (CH4),2007,kt,1012.7799,E
+Spain,Farm gate,Emissions (CH4),2008,kt,949.5092,E
+Spain,Farm gate,Emissions (CH4),2009,kt,964.8753,E
+Spain,Farm gate,Emissions (CH4),2010,kt,945.8601,E
+Spain,Farm gate,Emissions (CH4),2011,kt,919.6262,E
+Spain,Farm gate,Emissions (CH4),2012,kt,901.7552,E
+Spain,Farm gate,Emissions (CH4),2013,kt,895.1148,E
+Spain,Farm gate,Emissions (CH4),2014,kt,923.0194,E
+Spain,Farm gate,Emissions (CH4),2015,kt,957.8317,E
+Spain,Farm gate,Emissions (CH4),2016,kt,964.0553,E
+Spain,Farm gate,Emissions (CH4),2017,kt,976.5174,E
+Spain,Farm gate,Emissions (CH4),2018,kt,987.9947,E
+Spain,Farm gate,Emissions (CH4),2019,kt,993.4877,E
+Spain,Farm gate,Emissions (CH4),2020,kt,1010.0875,E
+Spain,Farm gate,Emissions (CH4),2021,kt,1008.296,E
+Spain,Farm gate,Emissions (CH4),2022,kt,978.9061,E
+Spain,Farm gate,Emissions (CH4),2023,kt,953.4941,E
+Spain,Farm gate,Emissions (N2O),2001,kt,60.3011,E
+Spain,Farm gate,Emissions (N2O),2002,kt,59.6484,E
+Spain,Farm gate,Emissions (N2O),2003,kt,63.5587,E
+Spain,Farm gate,Emissions (N2O),2004,kt,61.9378,E
+Spain,Farm gate,Emissions (N2O),2005,kt,56.2778,E
+Spain,Farm gate,Emissions (N2O),2006,kt,57.4812,E
+Spain,Farm gate,Emissions (N2O),2007,kt,59.5939,E
+Spain,Farm gate,Emissions (N2O),2008,kt,52.3241,E
+Spain,Farm gate,Emissions (N2O),2009,kt,51.9107,E
+Spain,Farm gate,Emissions (N2O),2010,kt,55.0322,E
+Spain,Farm gate,Emissions (N2O),2011,kt,52.388,E
+Spain,Farm gate,Emissions (N2O),2012,kt,51.1959,E
+Spain,Farm gate,Emissions (N2O),2013,kt,55.0235,E
+Spain,Farm gate,Emissions (N2O),2014,kt,57.5465,E
+Spain,Farm gate,Emissions (N2O),2015,kt,58.3103,E
+Spain,Farm gate,Emissions (N2O),2016,kt,57.6511,E
+Spain,Farm gate,Emissions (N2O),2017,kt,58.7048,E
+Spain,Farm gate,Emissions (N2O),2018,kt,59.7224,E
+Spain,Farm gate,Emissions (N2O),2019,kt,58.4943,E
+Spain,Farm gate,Emissions (N2O),2020,kt,61.5725,E
+Spain,Farm gate,Emissions (N2O),2021,kt,60.783,E
+Spain,Farm gate,Emissions (N2O),2022,kt,53.136,E
+Spain,Farm gate,Emissions (N2O),2023,kt,51.0877,E
+Spain,IPCC Agriculture,Emissions (CH4),2001,kt,1007.4169,E
+Spain,IPCC Agriculture,Emissions (CH4),2002,kt,1016.912,E
+Spain,IPCC Agriculture,Emissions (CH4),2003,kt,1024.0238,E
+Spain,IPCC Agriculture,Emissions (CH4),2004,kt,1030.2991,E
+Spain,IPCC Agriculture,Emissions (CH4),2005,kt,1012.0679,E
+Spain,IPCC Agriculture,Emissions (CH4),2006,kt,990.7639,E
+Spain,IPCC Agriculture,Emissions (CH4),2007,kt,1012.2607,E
+Spain,IPCC Agriculture,Emissions (CH4),2008,kt,949.0412,E
+Spain,IPCC Agriculture,Emissions (CH4),2009,kt,964.4846,E
+Spain,IPCC Agriculture,Emissions (CH4),2010,kt,945.4996,E
+Spain,IPCC Agriculture,Emissions (CH4),2011,kt,919.2193,E
+Spain,IPCC Agriculture,Emissions (CH4),2012,kt,901.2066,E
+Spain,IPCC Agriculture,Emissions (CH4),2013,kt,894.5098,E
+Spain,IPCC Agriculture,Emissions (CH4),2014,kt,922.4474,E
+Spain,IPCC Agriculture,Emissions (CH4),2015,kt,957.288,E
+Spain,IPCC Agriculture,Emissions (CH4),2016,kt,963.5186,E
+Spain,IPCC Agriculture,Emissions (CH4),2017,kt,975.9709,E
+Spain,IPCC Agriculture,Emissions (CH4),2018,kt,987.4449,E
+Spain,IPCC Agriculture,Emissions (CH4),2019,kt,992.9111,E
+Spain,IPCC Agriculture,Emissions (CH4),2020,kt,1009.4864,E
+Spain,IPCC Agriculture,Emissions (CH4),2021,kt,1007.673,E
+Spain,IPCC Agriculture,Emissions (CH4),2022,kt,978.3352,E
+Spain,IPCC Agriculture,Emissions (CH4),2023,kt,952.8982,E
+Spain,IPCC Agriculture,Emissions (N2O),2001,kt,58.1306,E
+Spain,IPCC Agriculture,Emissions (N2O),2002,kt,57.5169,E
+Spain,IPCC Agriculture,Emissions (N2O),2003,kt,61.1951,E
+Spain,IPCC Agriculture,Emissions (N2O),2004,kt,59.2446,E
+Spain,IPCC Agriculture,Emissions (N2O),2005,kt,53.6356,E
+Spain,IPCC Agriculture,Emissions (N2O),2006,kt,55.2448,E
+Spain,IPCC Agriculture,Emissions (N2O),2007,kt,57.186,E
+Spain,IPCC Agriculture,Emissions (N2O),2008,kt,50.1766,E
+Spain,IPCC Agriculture,Emissions (N2O),2009,kt,49.889,E
+Spain,IPCC Agriculture,Emissions (N2O),2010,kt,53.0788,E
+Spain,IPCC Agriculture,Emissions (N2O),2011,kt,50.6149,E
+Spain,IPCC Agriculture,Emissions (N2O),2012,kt,49.2622,E
+Spain,IPCC Agriculture,Emissions (N2O),2013,kt,53.0128,E
+Spain,IPCC Agriculture,Emissions (N2O),2014,kt,55.6658,E
+Spain,IPCC Agriculture,Emissions (N2O),2015,kt,56.166,E
+Spain,IPCC Agriculture,Emissions (N2O),2016,kt,55.359,E
+Spain,IPCC Agriculture,Emissions (N2O),2017,kt,56.3836,E
+Spain,IPCC Agriculture,Emissions (N2O),2018,kt,57.2945,E
+Spain,IPCC Agriculture,Emissions (N2O),2019,kt,56.0001,E
+Spain,IPCC Agriculture,Emissions (N2O),2020,kt,58.893,E
+Spain,IPCC Agriculture,Emissions (N2O),2021,kt,58.0396,E
+Spain,IPCC Agriculture,Emissions (N2O),2022,kt,50.5062,E
+Spain,IPCC Agriculture,Emissions (N2O),2023,kt,48.7886,E

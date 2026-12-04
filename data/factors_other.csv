@@ -1,0 +1,18 @@
+factor,value,unit,ref
+GWP_CH4,28,kg CO2e per kg,IPCC AR5 100-year
+GWP_N2O,265,kg CO2e per kg,IPCC AR5 100-year
+EF1,0.01,kg N2O-N per kg N,IPCC 2006 Table 11.1
+EF4,0.01,kg N2O-N per kg N volatilised,IPCC 2006 Table 11.3
+EF5,0.0075,kg N2O-N per kg N leached,IPCC 2006 Table 11.3
+FracGASF,0.10,fraction,IPCC 2006 Table 11.3
+FracGASM,0.20,fraction,IPCC 2006 Table 11.3
+FracLEACH,0.30,fraction,IPCC 2006 Table 11.3
+rice_EFc_India,0.85,kg CH4 per ha per day,IPCC 2019 Refinement Table 5.11 South Asia
+rice_EFc_Spain,1.56,kg CH4 per ha per day,IPCC 2019 Refinement Table 5.11 Europe
+rice_days_India,112,days,IPCC 2019 Refinement Table 5.11A South Asia
+rice_days_Spain,123,days,IPCC 2019 Refinement Table 5.11A Europe
+rice_SFp,1.22,dimensionless,IPCC 2019 Refinement Table 5.13 aggregated case
+rice_SFo,1.00,dimensionless,No organic amendment data at Tier 1
+burn_fraction_area,0.10,fraction,FAOSTAT crops emissions methodological note (after IPCC 2000 Good Practice Guidance)
+burn_Gef_CH4,2.7,g per kg dry matter,IPCC 2006 Table 2.5 agricultural residues
+burn_Gef_N2O,0.07,g per kg dry matter,IPCC 2006 Table 2.5 agricultural residues

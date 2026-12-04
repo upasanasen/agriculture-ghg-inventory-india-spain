@@ -1,0 +1,973 @@
+Area,Item,Year,Unit,Value,Flag
+India,Asses,2001,An,720000.0,A
+India,Asses,2002,An,684000.0,A
+India,Asses,2003,An,650000.0,A
+India,Asses,2004,An,590000.0,A
+India,Asses,2005,An,534000.0,A
+India,Asses,2006,An,483000.0,A
+India,Asses,2007,An,438000.0,A
+India,Asses,2008,An,416000.0,X
+India,Asses,2009,An,395000.0,X
+India,Asses,2010,An,375000.0,X
+India,Asses,2011,An,357000.0,X
+India,Asses,2012,An,318787.0,A
+India,Asses,2013,An,303000.0,E
+India,Asses,2014,An,288000.0,E
+India,Asses,2015,An,274000.0,E
+India,Asses,2016,An,260000.0,E
+India,Asses,2017,An,247000.0,E
+India,Asses,2018,An,188707.0,I
+India,Asses,2019,An,123587.0,A
+India,Asses,2020,An,80071.0,I
+India,Asses,2021,An,110668.0,I
+India,Asses,2022,An,89424.0,I
+India,Asses,2023,An,68733.0,I
+India,Buffalo,2001,An,95173000.0,A
+India,Buffalo,2002,An,96534000.0,A
+India,Buffalo,2003,An,97922000.0,A
+India,Buffalo,2004,An,99724000.0,A
+India,Buffalo,2005,An,101559000.0,A
+India,Buffalo,2006,An,103427000.0,A
+India,Buffalo,2007,An,105340000.0,A
+India,Buffalo,2008,An,106014000.0,X
+India,Buffalo,2009,An,106693000.0,X
+India,Buffalo,2010,An,107375000.0,X
+India,Buffalo,2011,An,108063000.0,X
+India,Buffalo,2012,An,108702122.0,A
+India,Buffalo,2013,An,109400000.0,E
+India,Buffalo,2014,An,110000000.0,E
+India,Buffalo,2015,An,110313638.0,I
+India,Buffalo,2016,An,110361500.0,I
+India,Buffalo,2017,An,110233529.0,I
+India,Buffalo,2018,An,110045533.0,I
+India,Buffalo,2019,An,109851678.0,A
+India,Buffalo,2020,An,109668844.0,I
+India,Buffalo,2021,An,111450919.0,I
+India,Buffalo,2022,An,111749635.0,I
+India,Buffalo,2023,An,112063575.0,I
+India,Camels,2001,An,714000.0,A
+India,Camels,2002,An,672000.0,A
+India,Camels,2003,An,632000.0,A
+India,Camels,2004,An,601000.0,A
+India,Camels,2005,An,572000.0,A
+India,Camels,2006,An,545000.0,A
+India,Camels,2007,An,517000.0,A
+India,Camels,2008,An,496000.0,X
+India,Camels,2009,An,476000.0,X
+India,Camels,2010,An,457000.0,X
+India,Camels,2011,An,439000.0,X
+India,Camels,2012,An,400274.0,A
+India,Camels,2013,An,380000.0,E
+India,Camels,2014,An,380000.0,E
+India,Camels,2015,An,361909.0,I
+India,Camels,2016,An,337244.0,I
+India,Camels,2017,An,308768.0,I
+India,Camels,2018,An,280333.0,I
+India,Camels,2019,An,251956.0,A
+India,Camels,2020,An,224033.0,I
+India,Camels,2021,An,219568.0,I
+India,Camels,2022,An,202740.0,I
+India,Camels,2023,An,188890.0,I
+India,"Cattle, dairy",2001,An,34108000.0,A
+India,"Cattle, dairy",2002,An,34640000.0,A
+India,"Cattle, dairy",2003,An,35803000.0,A
+India,"Cattle, dairy",2004,An,36027000.0,A
+India,"Cattle, dairy",2005,An,36586000.0,A
+India,"Cattle, dairy",2006,An,36478000.0,A
+India,"Cattle, dairy",2007,An,39729000.0,A
+India,"Cattle, dairy",2008,An,40522000.0,A
+India,"Cattle, dairy",2009,An,41461000.0,A
+India,"Cattle, dairy",2010,An,42755000.0,A
+India,"Cattle, dairy",2011,An,43717000.0,A
+India,"Cattle, dairy",2012,An,44513330.0,A
+India,"Cattle, dairy",2013,An,44791256.0,A
+India,"Cattle, dairy",2014,An,45949160.0,A
+India,"Cattle, dairy",2015,An,47168310.0,A
+India,"Cattle, dairy",2016,An,49128270.0,A
+India,"Cattle, dairy",2017,An,50905190.0,A
+India,"Cattle, dairy",2018,An,52841810.0,A
+India,"Cattle, dairy",2019,An,54394497.0,A
+India,"Cattle, dairy",2020,An,57585529.0,A
+India,"Cattle, dairy",2021,An,59614630.0,A
+India,"Cattle, dairy",2022,An,60562270.0,A
+India,"Cattle, dairy",2023,An,63596100.0,A
+India,"Cattle, non-dairy",2001,An,155552000.0,E
+India,"Cattle, non-dairy",2002,An,152782000.0,E
+India,"Cattle, non-dairy",2003,An,149377992.0,E
+India,"Cattle, non-dairy",2004,An,152543000.0,E
+India,"Cattle, non-dairy",2005,An,155434992.0,E
+India,"Cattle, non-dairy",2006,An,159057008.0,E
+India,"Cattle, non-dairy",2007,An,159346008.0,E
+India,"Cattle, non-dairy",2008,An,156922992.0,E
+India,"Cattle, non-dairy",2009,An,154354008.0,E
+India,"Cattle, non-dairy",2010,An,151429992.0,E
+India,"Cattle, non-dairy",2011,An,148838008.0,E
+India,"Cattle, non-dairy",2012,An,146390775.0,E
+India,"Cattle, non-dairy",2013,An,144208744.0,E
+India,"Cattle, non-dairy",2014,An,141050840.0,E
+India,"Cattle, non-dairy",2015,An,140906883.0,E
+India,"Cattle, non-dairy",2016,An,140025928.0,E
+India,"Cattle, non-dairy",2017,An,139580071.0,E
+India,"Cattle, non-dairy",2018,An,139115726.0,E
+India,"Cattle, non-dairy",2019,An,139068374.0,E
+India,"Cattle, non-dairy",2020,An,137353711.0,E
+India,"Cattle, non-dairy",2021,An,133828340.0,E
+India,"Cattle, non-dairy",2022,An,133640448.0,E
+India,"Cattle, non-dairy",2023,An,130943344.0,E
+India,"Chickens, broilers",2001,An,211000000.0,E
+India,"Chickens, broilers",2002,An,228000000.0,E
+India,"Chickens, broilers",2003,An,257399000.0,E
+India,"Chickens, broilers",2004,An,281076000.0,E
+India,"Chickens, broilers",2005,An,316536000.0,E
+India,"Chickens, broilers",2006,An,342996000.0,E
+India,"Chickens, broilers",2007,An,369734000.0,E
+India,"Chickens, broilers",2008,An,374456000.0,E
+India,"Chickens, broilers",2009,An,369771000.0,E
+India,"Chickens, broilers",2010,An,359642000.0,E
+India,"Chickens, broilers",2011,An,371276000.0,E
+India,"Chickens, broilers",2012,An,370628500.0,E
+India,"Chickens, broilers",2013,An,384234355.0,E
+India,"Chickens, broilers",2014,An,400389000.0,E
+India,"Chickens, broilers",2015,An,363061721.0,E
+India,"Chickens, broilers",2016,An,374727346.0,E
+India,"Chickens, broilers",2017,An,375945818.0,E
+India,"Chickens, broilers",2018,An,349298305.0,E
+India,"Chickens, broilers",2019,An,282995594.0,E
+India,"Chickens, broilers",2020,An,262068495.0,E
+India,"Chickens, broilers",2021,An,233473760.0,E
+India,"Chickens, broilers",2022,An,206261216.0,E
+India,"Chickens, broilers",2023,An,191622372.0,E
+India,"Chickens, layers",2001,An,185000000.0,I
+India,"Chickens, layers",2002,An,191000000.0,I
+India,"Chickens, layers",2003,An,200000000.0,I
+India,"Chickens, layers",2004,An,212000000.0,I
+India,"Chickens, layers",2005,An,215000000.0,I
+India,"Chickens, layers",2006,An,230000000.0,I
+India,"Chickens, layers",2007,An,248000000.0,I
+India,"Chickens, layers",2008,An,258104000.0,I
+India,"Chickens, layers",2009,An,277969000.0,I
+India,"Chickens, layers",2010,An,303658000.0,I
+India,"Chickens, layers",2011,An,307724000.0,I
+India,"Chickens, layers",2012,An,322017500.0,I
+India,"Chickens, layers",2013,An,324765645.0,I
+India,"Chickens, layers",2014,An,324611000.0,I
+India,"Chickens, layers",2015,An,378043000.0,I
+India,"Chickens, layers",2016,An,382677000.0,I
+India,"Chickens, layers",2017,An,398064400.0,I
+India,"Chickens, layers",2018,An,441579060.0,I
+India,"Chickens, layers",2019,An,524898746.0,I
+India,"Chickens, layers",2020,An,559039525.0,I
+India,"Chickens, layers",2021,An,594892000.0,I
+India,"Chickens, layers",2022,An,630800000.0,I
+India,"Chickens, layers",2023,An,653377628.0,I
+India,Ducks,2001,An,30300000.0,A
+India,Ducks,2002,An,30100000.0,A
+India,Ducks,2003,An,29959000.0,A
+India,Ducks,2004,An,29400000.0,A
+India,Ducks,2005,An,28800000.0,A
+India,Ducks,2006,An,28200000.0,A
+India,Ducks,2007,An,27643000.0,A
+India,Ducks,2008,An,26800000.0,X
+India,Ducks,2009,An,26000000.0,X
+India,Ducks,2010,An,25300000.0,X
+India,Ducks,2011,An,24500000.0,X
+India,Ducks,2012,An,23539000.0,A
+India,Ducks,2013,An,22700000.0,E
+India,Ducks,2014,An,21900000.0,E
+India,Ducks,2015,An,24713681.0,I
+India,Ducks,2016,An,27529491.0,I
+India,Ducks,2017,An,29681440.0,I
+India,Ducks,2018,An,31562169.0,I
+India,Ducks,2019,An,33511140.0,A
+India,Ducks,2020,An,33611118.0,I
+India,Ducks,2021,An,33500000.0,E
+India,Ducks,2022,An,33449608.0,I
+India,Ducks,2023,An,33500000.0,E
+India,Goats,2001,An,123805000.0,E
+India,Goats,2002,An,124077000.0,E
+India,Goats,2003,An,124358000.0,A
+India,Goats,2004,An,128213000.0,A
+India,Goats,2005,An,132188000.0,A
+India,Goats,2006,An,136286000.0,A
+India,Goats,2007,An,140540000.0,A
+India,Goats,2008,An,139467008.0,X
+India,Goats,2009,An,138394000.0,X
+India,Goats,2010,An,137320992.0,X
+India,Goats,2011,An,136248000.0,X
+India,Goats,2012,An,135173093.0,A
+India,Goats,2013,An,140048182.0,I
+India,Goats,2014,An,141293209.0,I
+India,Goats,2015,An,142874037.0,I
+India,Goats,2016,An,144329883.0,I
+India,Goats,2017,An,145810486.0,I
+India,Goats,2018,An,147301276.0,I
+India,Goats,2019,An,148884786.0,A
+India,Goats,2020,An,153360000.0,E
+India,Goats,2021,An,160000000.0,E
+India,Goats,2022,An,177300000.0,E
+India,Goats,2023,An,194250000.0,E
+India,Horses,2001,An,776000.0,A
+India,Horses,2002,An,763000.0,A
+India,Horses,2003,An,751000.0,A
+India,Horses,2004,An,714000.0,A
+India,Horses,2005,An,678000.0,A
+India,Horses,2006,An,644000.0,A
+India,Horses,2007,An,612000.0,A
+India,Horses,2008,An,614000.0,X
+India,Horses,2009,An,617000.0,X
+India,Horses,2010,An,619000.0,X
+India,Horses,2011,An,622000.0,X
+India,Horses,2012,An,624732.0,A
+India,Horses,2013,An,628000.0,E
+India,Horses,2014,An,630000.0,E
+India,Horses,2015,An,566042.0,I
+India,Horses,2016,An,502507.0,I
+India,Horses,2017,An,447572.0,I
+India,Horses,2018,An,393174.0,I
+India,Horses,2019,An,342226.0,A
+India,Horses,2020,An,340000.0,E
+India,Horses,2021,An,336910.0,I
+India,Horses,2022,An,257962.0,I
+India,Horses,2023,An,214825.0,I
+India,Mules and hinnies,2001,An,190000.0,A
+India,Mules and hinnies,2002,An,183000.0,A
+India,Mules and hinnies,2003,An,176000.0,A
+India,Mules and hinnies,2004,An,164000.0,A
+India,Mules and hinnies,2005,An,154000.0,A
+India,Mules and hinnies,2006,An,143000.0,A
+India,Mules and hinnies,2007,An,137000.0,A
+India,Mules and hinnies,2008,An,149000.0,X
+India,Mules and hinnies,2009,An,162000.0,X
+India,Mules and hinnies,2010,An,175000.0,X
+India,Mules and hinnies,2011,An,191000.0,X
+India,Mules and hinnies,2012,An,196378.0,A
+India,Mules and hinnies,2013,An,200000.0,E
+India,Mules and hinnies,2014,An,200000.0,E
+India,Mules and hinnies,2015,An,192343.0,I
+India,Mules and hinnies,2016,An,184568.0,I
+India,Mules and hinnies,2017,An,174210.0,I
+India,Mules and hinnies,2018,An,146234.0,I
+India,Mules and hinnies,2019,An,84261.0,A
+India,Mules and hinnies,2020,An,42960.0,I
+India,Mules and hinnies,2021,An,99358.0,I
+India,Mules and hinnies,2022,An,95560.0,I
+India,Mules and hinnies,2023,An,94130.0,I
+India,Sheep,2001,An,60113000.0,A
+India,Sheep,2002,An,60787000.0,A
+India,Sheep,2003,An,61469000.0,A
+India,Sheep,2004,An,63848000.0,A
+India,Sheep,2005,An,66319000.0,A
+India,Sheep,2006,An,68885000.0,A
+India,Sheep,2007,An,71558000.0,A
+India,Sheep,2008,An,70265000.0,X
+India,Sheep,2009,An,68993000.0,X
+India,Sheep,2010,An,67744000.0,X
+India,Sheep,2011,An,66518000.0,X
+India,Sheep,2012,An,65069189.0,A
+India,Sheep,2013,An,68945606.0,I
+India,Sheep,2014,An,69714926.0,I
+India,Sheep,2015,An,70716262.0,I
+India,Sheep,2016,An,71652276.0,I
+India,Sheep,2017,An,72611209.0,I
+India,Sheep,2018,An,73579102.0,I
+India,Sheep,2019,An,74260615.0,A
+India,Sheep,2020,An,85940000.0,E
+India,Sheep,2021,An,91400000.0,E
+India,Sheep,2022,An,96846000.0,E
+India,Sheep,2023,An,106000000.0,E
+India,"Swine, breeding",2001,An,1344000.0,E
+India,"Swine, breeding",2002,An,1347800.0,E
+India,"Swine, breeding",2003,An,1351900.0,E
+India,"Swine, breeding",2004,An,1287800.0,E
+India,"Swine, breeding",2005,An,1226800.0,E
+India,"Swine, breeding",2006,An,1168600.0,E
+India,"Swine, breeding",2007,An,1113400.0,E
+India,"Swine, breeding",2008,An,1096700.0,E
+India,"Swine, breeding",2009,An,1080200.0,E
+India,"Swine, breeding",2010,An,1064000.0,E
+India,"Swine, breeding",2011,An,1048100.0,E
+India,"Swine, breeding",2012,An,1029370.0,E
+India,"Swine, breeding",2013,An,1013000.0,E
+India,"Swine, breeding",2014,An,1000000.0,E
+India,"Swine, breeding",2015,An,985110.0,E
+India,"Swine, breeding",2016,An,968642.0,E
+India,"Swine, breeding",2017,An,948966.0,E
+India,"Swine, breeding",2018,An,927293.0,E
+India,"Swine, breeding",2019,An,905549.0,E
+India,"Swine, breeding",2020,An,883897.0,E
+India,"Swine, breeding",2021,An,880762.0,E
+India,"Swine, breeding",2022,An,863558.0,E
+India,"Swine, breeding",2023,An,846755.0,E
+India,"Swine, market",2001,An,12096000.0,E
+India,"Swine, market",2002,An,12130200.0,E
+India,"Swine, market",2003,An,12167100.0,E
+India,"Swine, market",2004,An,11590200.0,E
+India,"Swine, market",2005,An,11041200.0,E
+India,"Swine, market",2006,An,10517400.0,E
+India,"Swine, market",2007,An,10020600.0,E
+India,"Swine, market",2008,An,9870300.0,E
+India,"Swine, market",2009,An,9721800.0,E
+India,"Swine, market",2010,An,9576000.0,E
+India,"Swine, market",2011,An,9432900.0,E
+India,"Swine, market",2012,An,9264326.0,E
+India,"Swine, market",2013,An,9117000.0,E
+India,"Swine, market",2014,An,9000000.0,E
+India,"Swine, market",2015,An,8865992.0,E
+India,"Swine, market",2016,An,8717778.0,E
+India,"Swine, market",2017,An,8540697.0,E
+India,"Swine, market",2018,An,8345641.0,E
+India,"Swine, market",2019,An,8149939.0,E
+India,"Swine, market",2020,An,7955071.0,E
+India,"Swine, market",2021,An,7926856.0,E
+India,"Swine, market",2022,An,7772018.0,E
+India,"Swine, market",2023,An,7620797.0,E
+India,All Animals,2001,An,910891000.0,E
+India,All Animals,2002,An,933700000.0,E
+India,All Animals,2003,An,972015992.0,E
+India,All Animals,2004,An,1017778000.0,E
+India,All Animals,2005,An,1066628992.0,E
+India,All Animals,2006,An,1118830008.0,E
+India,All Animals,2007,An,1174728008.0,E
+India,All Animals,2008,An,1185193000.0,E
+India,All Animals,2009,An,1196087008.0,E
+India,All Animals,2010,An,1207490984.0,E
+India,All Animals,2011,An,1218974008.0,E
+India,All Animals,2012,An,1227867375.0,E
+India,All Animals,2013,An,1250734788.0,E
+India,All Animals,2014,An,1266406136.0,E
+India,All Animals,2015,An,1289042929.0,E
+India,All Animals,2016,An,1311402432.0,E
+India,All Animals,2017,An,1333499356.0,E
+India,All Animals,2018,An,1355604365.0,E
+India,All Animals,2019,An,1377722948.0,E
+India,All Animals,2020,An,1408153254.0,E
+India,All Animals,2021,An,1427733770.0,E
+India,All Animals,2022,An,1459890438.0,E
+India,All Animals,2023,An,1494387149.0,E
+India,Camels and Llamas,2001,An,714000.0,A
+India,Camels and Llamas,2002,An,672000.0,A
+India,Camels and Llamas,2003,An,632000.0,A
+India,Camels and Llamas,2004,An,601000.0,A
+India,Camels and Llamas,2005,An,572000.0,A
+India,Camels and Llamas,2006,An,545000.0,A
+India,Camels and Llamas,2007,An,517000.0,A
+India,Camels and Llamas,2008,An,496000.0,X
+India,Camels and Llamas,2009,An,476000.0,X
+India,Camels and Llamas,2010,An,457000.0,X
+India,Camels and Llamas,2011,An,439000.0,X
+India,Camels and Llamas,2012,An,400274.0,A
+India,Camels and Llamas,2013,An,380000.0,E
+India,Camels and Llamas,2014,An,380000.0,E
+India,Camels and Llamas,2015,An,361909.0,E
+India,Camels and Llamas,2016,An,337244.0,E
+India,Camels and Llamas,2017,An,308768.0,E
+India,Camels and Llamas,2018,An,280333.0,E
+India,Camels and Llamas,2019,An,251956.0,A
+India,Camels and Llamas,2020,An,224033.0,E
+India,Camels and Llamas,2021,An,219568.0,E
+India,Camels and Llamas,2022,An,202740.0,E
+India,Camels and Llamas,2023,An,188890.0,E
+India,Cattle,2001,An,189660000.0,E
+India,Cattle,2002,An,187422000.0,E
+India,Cattle,2003,An,185180992.0,E
+India,Cattle,2004,An,188570000.0,E
+India,Cattle,2005,An,192020992.0,E
+India,Cattle,2006,An,195535008.0,E
+India,Cattle,2007,An,199075008.0,E
+India,Cattle,2008,An,197444992.0,E
+India,Cattle,2009,An,195815008.0,E
+India,Cattle,2010,An,194184992.0,E
+India,Cattle,2011,An,192555008.0,E
+India,Cattle,2012,An,190904105.0,E
+India,Cattle,2013,An,189000000.0,E
+India,Cattle,2014,An,187000000.0,E
+India,Cattle,2015,An,188075193.0,E
+India,Cattle,2016,An,189154198.0,E
+India,Cattle,2017,An,190485261.0,E
+India,Cattle,2018,An,191957536.0,E
+India,Cattle,2019,An,193462871.0,E
+India,Cattle,2020,An,194939240.0,E
+India,Cattle,2021,An,193442970.0,E
+India,Cattle,2022,An,194202718.0,E
+India,Cattle,2023,An,194539444.0,E
+India,Chickens,2001,An,396000000.0,E
+India,Chickens,2002,An,419000000.0,E
+India,Chickens,2003,An,457399000.0,E
+India,Chickens,2004,An,493076000.0,E
+India,Chickens,2005,An,531536000.0,E
+India,Chickens,2006,An,572996000.0,E
+India,Chickens,2007,An,617734000.0,E
+India,Chickens,2008,An,632560000.0,E
+India,Chickens,2009,An,647740000.0,E
+India,Chickens,2010,An,663300000.0,E
+India,Chickens,2011,An,679000000.0,E
+India,Chickens,2012,An,692646000.0,E
+India,Chickens,2013,An,709000000.0,E
+India,Chickens,2014,An,725000000.0,E
+India,Chickens,2015,An,741104721.0,E
+India,Chickens,2016,An,757404346.0,E
+India,Chickens,2017,An,774010218.0,E
+India,Chickens,2018,An,790877365.0,E
+India,Chickens,2019,An,807894340.0,E
+India,Chickens,2020,An,821108020.0,E
+India,Chickens,2021,An,828365760.0,E
+India,Chickens,2022,An,837061216.0,E
+India,Chickens,2023,An,845000000.0,E
+India,Mules and Asses,2001,An,910000.0,A
+India,Mules and Asses,2002,An,867000.0,A
+India,Mules and Asses,2003,An,826000.0,A
+India,Mules and Asses,2004,An,754000.0,A
+India,Mules and Asses,2005,An,688000.0,A
+India,Mules and Asses,2006,An,626000.0,A
+India,Mules and Asses,2007,An,575000.0,A
+India,Mules and Asses,2008,An,565000.0,X
+India,Mules and Asses,2009,An,557000.0,X
+India,Mules and Asses,2010,An,550000.0,X
+India,Mules and Asses,2011,An,548000.0,X
+India,Mules and Asses,2012,An,515165.0,A
+India,Mules and Asses,2013,An,503000.0,E
+India,Mules and Asses,2014,An,488000.0,E
+India,Mules and Asses,2015,An,466343.0,E
+India,Mules and Asses,2016,An,444568.0,E
+India,Mules and Asses,2017,An,421210.0,E
+India,Mules and Asses,2018,An,334941.0,E
+India,Mules and Asses,2019,An,207848.0,A
+India,Mules and Asses,2020,An,123031.0,E
+India,Mules and Asses,2021,An,210025.0,E
+India,Mules and Asses,2022,An,184984.0,E
+India,Mules and Asses,2023,An,162863.0,E
+India,Poultry Birds,2001,An,426300000.0,E
+India,Poultry Birds,2002,An,449100000.0,E
+India,Poultry Birds,2003,An,487358000.0,E
+India,Poultry Birds,2004,An,522476000.0,E
+India,Poultry Birds,2005,An,560336000.0,E
+India,Poultry Birds,2006,An,601196000.0,E
+India,Poultry Birds,2007,An,645377000.0,E
+India,Poultry Birds,2008,An,659360000.0,E
+India,Poultry Birds,2009,An,673740000.0,E
+India,Poultry Birds,2010,An,688600000.0,E
+India,Poultry Birds,2011,An,703500000.0,E
+India,Poultry Birds,2012,An,716185000.0,E
+India,Poultry Birds,2013,An,731700000.0,E
+India,Poultry Birds,2014,An,746900000.0,E
+India,Poultry Birds,2015,An,765818402.0,E
+India,Poultry Birds,2016,An,784933837.0,E
+India,Poultry Birds,2017,An,803691657.0,E
+India,Poultry Birds,2018,An,822439535.0,E
+India,Poultry Birds,2019,An,841405480.0,E
+India,Poultry Birds,2020,An,854719138.0,E
+India,Poultry Birds,2021,An,861865760.0,E
+India,Poultry Birds,2022,An,870510824.0,E
+India,Poultry Birds,2023,An,878500000.0,E
+India,Sheep and Goats,2001,An,183918000.0,E
+India,Sheep and Goats,2002,An,184864000.0,E
+India,Sheep and Goats,2003,An,185827000.0,A
+India,Sheep and Goats,2004,An,192061000.0,A
+India,Sheep and Goats,2005,An,198507000.0,A
+India,Sheep and Goats,2006,An,205171000.0,A
+India,Sheep and Goats,2007,An,212098000.0,A
+India,Sheep and Goats,2008,An,209732008.0,X
+India,Sheep and Goats,2009,An,207387000.0,X
+India,Sheep and Goats,2010,An,205064992.0,X
+India,Sheep and Goats,2011,An,202766000.0,X
+India,Sheep and Goats,2012,An,200242282.0,A
+India,Sheep and Goats,2013,An,208993788.0,E
+India,Sheep and Goats,2014,An,211008136.0,E
+India,Sheep and Goats,2015,An,213590299.0,E
+India,Sheep and Goats,2016,An,215982159.0,E
+India,Sheep and Goats,2017,An,218421694.0,E
+India,Sheep and Goats,2018,An,220880378.0,E
+India,Sheep and Goats,2019,An,223145401.0,A
+India,Sheep and Goats,2020,An,239300000.0,E
+India,Sheep and Goats,2021,An,251400000.0,E
+India,Sheep and Goats,2022,An,274146000.0,E
+India,Sheep and Goats,2023,An,300250000.0,E
+India,Swine,2001,An,13440000.0,E
+India,Swine,2002,An,13478000.0,E
+India,Swine,2003,An,13519000.0,E
+India,Swine,2004,An,12878000.0,E
+India,Swine,2005,An,12268000.0,E
+India,Swine,2006,An,11686000.0,E
+India,Swine,2007,An,11134000.0,E
+India,Swine,2008,An,10967000.0,E
+India,Swine,2009,An,10802000.0,E
+India,Swine,2010,An,10640000.0,E
+India,Swine,2011,An,10481000.0,E
+India,Swine,2012,An,10293695.0,E
+India,Swine,2013,An,10130000.0,E
+India,Swine,2014,An,10000000.0,E
+India,Swine,2015,An,9851102.0,E
+India,Swine,2016,An,9686420.0,E
+India,Swine,2017,An,9489664.0,E
+India,Swine,2018,An,9272935.0,E
+India,Swine,2019,An,9055488.0,E
+India,Swine,2020,An,8838968.0,E
+India,Swine,2021,An,8807618.0,E
+India,Swine,2022,An,8635575.0,E
+India,Swine,2023,An,8467552.0,E
+Spain,Asses,2001,An,140000.0,E
+Spain,Asses,2002,An,140000.0,E
+Spain,Asses,2003,An,140000.0,E
+Spain,Asses,2004,An,140000.0,E
+Spain,Asses,2005,An,142000.0,E
+Spain,Asses,2006,An,142000.0,E
+Spain,Asses,2007,An,142000.0,E
+Spain,Asses,2008,An,142000.0,E
+Spain,Asses,2009,An,142000.0,E
+Spain,Asses,2010,An,142000.0,E
+Spain,Asses,2011,An,142000.0,E
+Spain,Asses,2012,An,142000.0,E
+Spain,Asses,2013,An,142000.0,E
+Spain,Asses,2014,An,140000.0,E
+Spain,Asses,2015,An,139652.0,I
+Spain,Asses,2016,An,140978.0,I
+Spain,Asses,2017,An,140813.0,I
+Spain,Asses,2018,An,140829.0,I
+Spain,Asses,2019,An,140583.0,I
+Spain,Asses,2020,An,140450.0,I
+Spain,Asses,2021,An,140370.0,I
+Spain,Asses,2022,An,140290.0,I
+Spain,Asses,2023,An,140210.0,I
+Spain,Buffalo,2018,An,1130.0,A
+Spain,Buffalo,2019,An,970.0,A
+Spain,Buffalo,2020,An,960.0,A
+Spain,Buffalo,2021,An,980.0,A
+Spain,Buffalo,2022,An,980.0,A
+Spain,Buffalo,2023,An,870.0,A
+Spain,"Cattle, dairy",2001,An,1181986.0,A
+Spain,"Cattle, dairy",2002,An,1154000.0,A
+Spain,"Cattle, dairy",2003,An,1117670.0,A
+Spain,"Cattle, dairy",2004,An,1056920.0,A
+Spain,"Cattle, dairy",2005,An,1012000.0,A
+Spain,"Cattle, dairy",2006,An,942345.0,A
+Spain,"Cattle, dairy",2007,An,967449.0,A
+Spain,"Cattle, dairy",2008,An,903287.0,A
+Spain,"Cattle, dairy",2009,An,888300.0,A
+Spain,"Cattle, dairy",2010,An,828300.0,A
+Spain,"Cattle, dairy",2011,An,797900.0,A
+Spain,"Cattle, dairy",2012,An,827200.0,A
+Spain,"Cattle, dairy",2013,An,856800.0,A
+Spain,"Cattle, dairy",2014,An,844800.0,A
+Spain,"Cattle, dairy",2015,An,844114.0,A
+Spain,"Cattle, dairy",2016,An,818671.0,A
+Spain,"Cattle, dairy",2017,An,726131.0,A
+Spain,"Cattle, dairy",2018,An,816690.0,A
+Spain,"Cattle, dairy",2019,An,812870.0,A
+Spain,"Cattle, dairy",2020,An,810740.0,A
+Spain,"Cattle, dairy",2021,An,808860.0,A
+Spain,"Cattle, dairy",2022,An,809990.0,A
+Spain,"Cattle, dairy",2023,An,785590.0,A
+Spain,"Cattle, non-dairy",2001,An,5228794.0,E
+Spain,"Cattle, non-dairy",2002,An,5323895.0,E
+Spain,"Cattle, non-dairy",2003,An,5430709.0,E
+Spain,"Cattle, non-dairy",2004,An,5596167.0,E
+Spain,"Cattle, non-dairy",2005,An,5451430.0,E
+Spain,"Cattle, non-dairy",2006,An,5241747.0,E
+Spain,"Cattle, non-dairy",2007,An,5617531.0,E
+Spain,"Cattle, non-dairy",2008,An,5116913.0,E
+Spain,"Cattle, non-dairy",2009,An,5194100.0,E
+Spain,"Cattle, non-dairy",2010,An,5246800.0,E
+Spain,"Cattle, non-dairy",2011,An,5125300.0,E
+Spain,"Cattle, non-dairy",2012,An,4985400.0,E
+Spain,"Cattle, non-dairy",2013,An,4840110.0,E
+Spain,"Cattle, non-dairy",2014,An,5233900.0,E
+Spain,"Cattle, non-dairy",2015,An,5338793.0,E
+Spain,"Cattle, non-dairy",2016,An,5438386.0,E
+Spain,"Cattle, non-dairy",2017,An,5739616.0,E
+Spain,"Cattle, non-dairy",2018,An,5693900.0,E
+Spain,"Cattle, non-dairy",2019,An,5787460.0,E
+Spain,"Cattle, non-dairy",2020,An,5825690.0,E
+Spain,"Cattle, non-dairy",2021,An,5767440.0,E
+Spain,"Cattle, non-dairy",2022,An,5645140.0,E
+Spain,"Cattle, non-dairy",2023,An,5509050.0,E
+Spain,"Chickens, broilers",2001,An,124943036.0,E
+Spain,"Chickens, broilers",2002,An,128514162.0,E
+Spain,"Chickens, broilers",2003,An,125366133.0,E
+Spain,"Chickens, broilers",2004,An,121237199.0,E
+Spain,"Chickens, broilers",2005,An,122599420.0,E
+Spain,"Chickens, broilers",2006,An,122803651.0,E
+Spain,"Chickens, broilers",2007,An,123719644.0,E
+Spain,"Chickens, broilers",2008,An,124797493.0,E
+Spain,"Chickens, broilers",2009,An,129407000.0,E
+Spain,"Chickens, broilers",2010,An,127220227.0,E
+Spain,"Chickens, broilers",2011,An,128841024.0,E
+Spain,"Chickens, broilers",2012,An,136519439.0,E
+Spain,"Chickens, broilers",2013,An,138092000.0,E
+Spain,"Chickens, broilers",2014,An,136643399.0,E
+Spain,"Chickens, broilers",2015,An,136475857.0,E
+Spain,"Chickens, broilers",2016,An,134059985.0,E
+Spain,"Chickens, broilers",2017,An,138879651.0,E
+Spain,"Chickens, broilers",2018,An,141597548.0,E
+Spain,"Chickens, broilers",2019,An,142862874.0,E
+Spain,"Chickens, broilers",2020,An,136617150.0,E
+Spain,"Chickens, broilers",2021,An,144673414.0,E
+Spain,"Chickens, broilers",2022,An,145178534.0,E
+Spain,"Chickens, broilers",2023,An,147376577.0,E
+Spain,"Chickens, layers",2001,An,47096000.0,I
+Spain,"Chickens, layers",2002,An,46919000.0,I
+Spain,"Chickens, layers",2003,An,48428000.0,I
+Spain,"Chickens, layers",2004,An,52433000.0,I
+Spain,"Chickens, layers",2005,An,51142000.0,I
+Spain,"Chickens, layers",2006,An,51090000.0,I
+Spain,"Chickens, layers",2007,An,50495000.0,I
+Spain,"Chickens, layers",2008,An,49995000.0,I
+Spain,"Chickens, layers",2009,An,50593000.0,I
+Spain,"Chickens, layers",2010,An,51108773.0,I
+Spain,"Chickens, layers",2011,An,49494000.0,I
+Spain,"Chickens, layers",2012,An,43642000.0,I
+Spain,"Chickens, layers",2013,An,44668000.0,I
+Spain,"Chickens, layers",2014,An,46513000.0,I
+Spain,"Chickens, layers",2015,An,47835000.0,I
+Spain,"Chickens, layers",2016,An,48140015.0,I
+Spain,"Chickens, layers",2017,An,48904099.0,I
+Spain,"Chickens, layers",2018,An,48121599.0,I
+Spain,"Chickens, layers",2019,An,48228000.0,I
+Spain,"Chickens, layers",2020,An,56858570.0,I
+Spain,"Chickens, layers",2021,An,49079000.0,I
+Spain,"Chickens, layers",2022,An,49446000.0,I
+Spain,"Chickens, layers",2023,An,50530000.0,I
+Spain,Ducks,2001,An,160611.0,I
+Spain,Ducks,2002,An,167825.0,I
+Spain,Ducks,2003,An,163266.0,I
+Spain,Ducks,2004,An,176523.0,I
+Spain,Ducks,2005,An,184705.0,I
+Spain,Ducks,2006,An,192901.0,I
+Spain,Ducks,2007,An,201103.0,I
+Spain,Ducks,2008,An,209305.0,I
+Spain,Ducks,2009,An,217498.0,I
+Spain,Ducks,2010,An,225672.0,I
+Spain,Ducks,2011,An,233814.0,I
+Spain,Ducks,2012,An,241894.0,I
+Spain,Ducks,2013,An,261000.0,E
+Spain,Ducks,2014,An,274000.0,E
+Spain,Ducks,2015,An,278000.0,E
+Spain,Ducks,2016,An,252000.0,E
+Spain,Ducks,2017,An,263000.0,E
+Spain,Ducks,2018,An,311000.0,E
+Spain,Ducks,2019,An,307000.0,E
+Spain,Ducks,2020,An,254610.0,A
+Spain,Ducks,2021,An,274000.0,E
+Spain,Ducks,2022,An,164000.0,E
+Spain,Ducks,2023,An,250000.0,E
+Spain,Goats,2001,An,2875659.0,A
+Spain,Goats,2002,An,3046716.0,A
+Spain,Goats,2003,An,3163804.0,A
+Spain,Goats,2004,An,2833221.0,A
+Spain,Goats,2005,An,2904690.0,A
+Spain,Goats,2006,An,2956729.0,A
+Spain,Goats,2007,An,2891574.0,A
+Spain,Goats,2008,An,2959300.0,A
+Spain,Goats,2009,An,2933782.0,A
+Spain,Goats,2010,An,2903779.0,A
+Spain,Goats,2011,An,2692898.0,A
+Spain,Goats,2012,An,2637340.0,A
+Spain,Goats,2013,An,2609990.0,A
+Spain,Goats,2014,An,2704250.0,A
+Spain,Goats,2015,An,3009582.0,A
+Spain,Goats,2016,An,3088035.0,A
+Spain,Goats,2017,An,3059731.0,A
+Spain,Goats,2018,An,2764790.0,A
+Spain,Goats,2019,An,2659110.0,A
+Spain,Goats,2020,An,2651040.0,A
+Spain,Goats,2021,An,2589760.0,A
+Spain,Goats,2022,An,2463450.0,A
+Spain,Goats,2023,An,2293470.0,A
+Spain,Horses,2001,An,238000.0,A
+Spain,Horses,2002,An,238000.0,E
+Spain,Horses,2003,An,238000.0,E
+Spain,Horses,2004,An,238000.0,E
+Spain,Horses,2005,An,240000.0,E
+Spain,Horses,2006,An,245000.0,E
+Spain,Horses,2007,An,250000.0,E
+Spain,Horses,2008,An,248000.0,E
+Spain,Horses,2009,An,250000.0,E
+Spain,Horses,2010,An,250000.0,E
+Spain,Horses,2011,An,250000.0,E
+Spain,Horses,2012,An,250000.0,E
+Spain,Horses,2013,An,250000.0,E
+Spain,Horses,2014,An,250000.0,E
+Spain,Horses,2015,An,318000.0,A
+Spain,Horses,2016,An,312725.0,A
+Spain,Horses,2017,An,307441.0,I
+Spain,Horses,2018,An,230000.0,E
+Spain,Horses,2019,An,230000.0,E
+Spain,Horses,2020,An,230000.0,E
+Spain,Horses,2021,An,240016.0,I
+Spain,Horses,2022,An,250935.0,I
+Spain,Horses,2023,An,251406.0,I
+Spain,Mules and hinnies,2001,An,115000.0,E
+Spain,Mules and hinnies,2002,An,110000.0,E
+Spain,Mules and hinnies,2003,An,110000.0,E
+Spain,Mules and hinnies,2004,An,110000.0,E
+Spain,Mules and hinnies,2005,An,110000.0,E
+Spain,Mules and hinnies,2006,An,110000.0,E
+Spain,Mules and hinnies,2007,An,110000.0,E
+Spain,Mules and hinnies,2008,An,110000.0,E
+Spain,Mules and hinnies,2009,An,110000.0,E
+Spain,Mules and hinnies,2010,An,110000.0,E
+Spain,Mules and hinnies,2011,An,110000.0,E
+Spain,Mules and hinnies,2012,An,110000.0,E
+Spain,Mules and hinnies,2013,An,110000.0,E
+Spain,Mules and hinnies,2014,An,110000.0,E
+Spain,Mules and hinnies,2015,An,109930.0,I
+Spain,Mules and hinnies,2016,An,109374.0,I
+Spain,Mules and hinnies,2017,An,109394.0,I
+Spain,Mules and hinnies,2018,An,109382.0,I
+Spain,Mules and hinnies,2019,An,109103.0,I
+Spain,Mules and hinnies,2020,An,109100.0,I
+Spain,Mules and hinnies,2021,An,109020.0,I
+Spain,Mules and hinnies,2022,An,108940.0,I
+Spain,Mules and hinnies,2023,An,108860.0,I
+Spain,Sheep,2001,An,24400000.0,A
+Spain,Sheep,2002,An,23813172.0,A
+Spain,Sheep,2003,An,23485948.0,A
+Spain,Sheep,2004,An,22909668.0,A
+Spain,Sheep,2005,An,22749484.0,A
+Spain,Sheep,2006,An,22451628.0,A
+Spain,Sheep,2007,An,22194256.0,A
+Spain,Sheep,2008,An,19952300.0,A
+Spain,Sheep,2009,An,19718200.0,A
+Spain,Sheep,2010,An,18551600.0,A
+Spain,Sheep,2011,An,17002700.0,A
+Spain,Sheep,2012,An,16339370.0,A
+Spain,Sheep,2013,An,16118590.0,A
+Spain,Sheep,2014,An,15431800.0,A
+Spain,Sheep,2015,An,16522956.0,A
+Spain,Sheep,2016,An,15962892.0,A
+Spain,Sheep,2017,An,15963106.0,A
+Spain,Sheep,2018,An,15852530.0,A
+Spain,Sheep,2019,An,15478620.0,A
+Spain,Sheep,2020,An,15439220.0,A
+Spain,Sheep,2021,An,15081350.0,A
+Spain,Sheep,2022,An,14452590.0,A
+Spain,Sheep,2023,An,13596560.0,A
+Spain,"Swine, breeding",2001,An,2214931.0,E
+Spain,"Swine, breeding",2002,An,2351804.0,E
+Spain,"Swine, breeding",2003,An,2405568.0,E
+Spain,"Swine, breeding",2004,An,2489496.0,E
+Spain,"Swine, breeding",2005,An,2488402.0,E
+Spain,"Swine, breeding",2006,An,2621871.0,E
+Spain,"Swine, breeding",2007,An,2606123.0,E
+Spain,"Swine, breeding",2008,An,2602567.0,E
+Spain,"Swine, breeding",2009,An,2628960.0,E
+Spain,"Swine, breeding",2010,An,2570404.0,E
+Spain,"Swine, breeding",2011,An,2563490.0,E
+Spain,"Swine, breeding",2012,An,2525040.0,E
+Spain,"Swine, breeding",2013,An,2549472.0,E
+Spain,"Swine, breeding",2014,An,2656760.0,E
+Spain,"Swine, breeding",2015,An,2836734.0,E
+Spain,"Swine, breeding",2016,An,2923160.0,E
+Spain,"Swine, breeding",2017,An,2997136.0,E
+Spain,"Swine, breeding",2018,An,3080410.0,E
+Spain,"Swine, breeding",2019,An,3124604.0,E
+Spain,"Swine, breeding",2020,An,3279607.0,E
+Spain,"Swine, breeding",2021,An,3445409.0,E
+Spain,"Swine, breeding",2022,An,3407338.0,E
+Spain,"Swine, breeding",2023,An,3380304.0,E
+Spain,"Swine, market",2001,An,19934377.0,E
+Spain,"Swine, market",2002,An,21166236.0,E
+Spain,"Swine, market",2003,An,21650108.0,E
+Spain,"Swine, market",2004,An,22405460.0,E
+Spain,"Swine, market",2005,An,22395620.0,E
+Spain,"Swine, market",2006,An,23596835.0,E
+Spain,"Swine, market",2007,An,23455109.0,E
+Spain,"Swine, market",2008,An,23423105.0,E
+Spain,"Swine, market",2009,An,23660640.0,E
+Spain,"Swine, market",2010,An,23133636.0,E
+Spain,"Swine, market",2011,An,23071410.0,E
+Spain,"Swine, market",2012,An,22725360.0,E
+Spain,"Swine, market",2013,An,22945248.0,E
+Spain,"Swine, market",2014,An,23910840.0,E
+Spain,"Swine, market",2015,An,25530602.0,E
+Spain,"Swine, market",2016,An,26308436.0,E
+Spain,"Swine, market",2017,An,26974221.0,E
+Spain,"Swine, market",2018,An,27723690.0,E
+Spain,"Swine, market",2019,An,28121436.0,E
+Spain,"Swine, market",2020,An,29516463.0,E
+Spain,"Swine, market",2021,An,31008681.0,E
+Spain,"Swine, market",2022,An,30666042.0,E
+Spain,"Swine, market",2023,An,30422736.0,E
+Spain,Turkeys,2001,An,1900000.0,E
+Spain,Turkeys,2002,An,1300000.0,E
+Spain,Turkeys,2003,An,1300000.0,E
+Spain,Turkeys,2004,An,1200000.0,E
+Spain,Turkeys,2005,An,1100000.0,E
+Spain,Turkeys,2006,An,1200000.0,E
+Spain,Turkeys,2007,An,1400000.0,E
+Spain,Turkeys,2008,An,1400000.0,E
+Spain,Turkeys,2009,An,1400000.0,E
+Spain,Turkeys,2010,An,4900000.0,E
+Spain,Turkeys,2011,An,5500000.0,E
+Spain,Turkeys,2012,An,6400000.0,E
+Spain,Turkeys,2013,An,6500000.0,E
+Spain,Turkeys,2014,An,6700000.0,E
+Spain,Turkeys,2015,An,7400000.0,E
+Spain,Turkeys,2016,An,8300000.0,E
+Spain,Turkeys,2017,An,8500000.0,E
+Spain,Turkeys,2018,An,9100000.0,E
+Spain,Turkeys,2019,An,9300000.0,E
+Spain,Turkeys,2020,An,9237010.0,A
+Spain,Turkeys,2021,An,9000000.0,E
+Spain,Turkeys,2022,An,9200000.0,E
+Spain,Turkeys,2023,An,9377610.0,I
+Spain,All Animals,2001,An,230428394.0,E
+Spain,All Animals,2002,An,234244810.0,E
+Spain,All Animals,2003,An,232999206.0,E
+Spain,All Animals,2004,An,232825654.0,E
+Spain,All Animals,2005,An,232519751.0,E
+Spain,All Animals,2006,An,233594707.0,E
+Spain,All Animals,2007,An,234049789.0,E
+Spain,All Animals,2008,An,231859269.0,E
+Spain,All Animals,2009,An,237143480.0,E
+Spain,All Animals,2010,An,237191191.0,E
+Spain,All Animals,2011,An,235824537.0,E
+Spain,All Animals,2012,An,237345043.0,E
+Spain,All Animals,2013,An,239943210.0,E
+Spain,All Animals,2014,An,241412749.0,E
+Spain,All Animals,2015,An,246639220.0,E
+Spain,All Animals,2016,An,245854657.0,E
+Spain,All Animals,2017,An,252564339.0,E
+Spain,All Animals,2018,An,255543499.0,E
+Spain,All Animals,2019,An,257162630.0,E
+Spain,All Animals,2020,An,260970610.0,E
+Spain,All Animals,2021,An,262218300.0,E
+Spain,All Animals,2022,An,261934229.0,E
+Spain,All Animals,2023,An,264023242.0,E
+Spain,Cattle,2001,An,6410780.0,E
+Spain,Cattle,2002,An,6477895.0,E
+Spain,Cattle,2003,An,6548379.0,E
+Spain,Cattle,2004,An,6653087.0,E
+Spain,Cattle,2005,An,6463430.0,E
+Spain,Cattle,2006,An,6184092.0,E
+Spain,Cattle,2007,An,6584980.0,E
+Spain,Cattle,2008,An,6020200.0,E
+Spain,Cattle,2009,An,6082400.0,E
+Spain,Cattle,2010,An,6075100.0,E
+Spain,Cattle,2011,An,5923200.0,E
+Spain,Cattle,2012,An,5812600.0,E
+Spain,Cattle,2013,An,5696910.0,E
+Spain,Cattle,2014,An,6078700.0,E
+Spain,Cattle,2015,An,6182908.0,E
+Spain,Cattle,2016,An,6257057.0,E
+Spain,Cattle,2017,An,6465747.0,E
+Spain,Cattle,2018,An,6510590.0,E
+Spain,Cattle,2019,An,6600330.0,E
+Spain,Cattle,2020,An,6636430.0,E
+Spain,Cattle,2021,An,6576300.0,E
+Spain,Cattle,2022,An,6455130.0,E
+Spain,Cattle,2023,An,6294640.0,E
+Spain,Chickens,2001,An,172039036.0,E
+Spain,Chickens,2002,An,175433162.0,E
+Spain,Chickens,2003,An,173794133.0,E
+Spain,Chickens,2004,An,173670199.0,E
+Spain,Chickens,2005,An,173741420.0,E
+Spain,Chickens,2006,An,173893651.0,E
+Spain,Chickens,2007,An,174214644.0,E
+Spain,Chickens,2008,An,174792493.0,E
+Spain,Chickens,2009,An,180000000.0,E
+Spain,Chickens,2010,An,178329000.0,E
+Spain,Chickens,2011,An,178335024.0,E
+Spain,Chickens,2012,An,180161439.0,E
+Spain,Chickens,2013,An,182760000.0,E
+Spain,Chickens,2014,An,183156399.0,E
+Spain,Chickens,2015,An,184310857.0,E
+Spain,Chickens,2016,An,182200000.0,E
+Spain,Chickens,2017,An,187783750.0,E
+Spain,Chickens,2018,An,189719147.0,E
+Spain,Chickens,2019,An,191090874.0,E
+Spain,Chickens,2020,An,193475720.0,E
+Spain,Chickens,2021,An,193752414.0,E
+Spain,Chickens,2022,An,194624534.0,E
+Spain,Chickens,2023,An,197906577.0,E
+Spain,Mules and Asses,2001,An,255000.0,E
+Spain,Mules and Asses,2002,An,250000.0,E
+Spain,Mules and Asses,2003,An,250000.0,E
+Spain,Mules and Asses,2004,An,250000.0,E
+Spain,Mules and Asses,2005,An,252000.0,E
+Spain,Mules and Asses,2006,An,252000.0,E
+Spain,Mules and Asses,2007,An,252000.0,E
+Spain,Mules and Asses,2008,An,252000.0,E
+Spain,Mules and Asses,2009,An,252000.0,E
+Spain,Mules and Asses,2010,An,252000.0,E
+Spain,Mules and Asses,2011,An,252000.0,E
+Spain,Mules and Asses,2012,An,252000.0,E
+Spain,Mules and Asses,2013,An,252000.0,E
+Spain,Mules and Asses,2014,An,250000.0,E
+Spain,Mules and Asses,2015,An,249582.0,E
+Spain,Mules and Asses,2016,An,250352.0,E
+Spain,Mules and Asses,2017,An,250207.0,E
+Spain,Mules and Asses,2018,An,250211.0,E
+Spain,Mules and Asses,2019,An,249686.0,E
+Spain,Mules and Asses,2020,An,249550.0,E
+Spain,Mules and Asses,2021,An,249390.0,E
+Spain,Mules and Asses,2022,An,249229.0,E
+Spain,Mules and Asses,2023,An,249069.0,E
+Spain,Poultry Birds,2001,An,174099647.0,E
+Spain,Poultry Birds,2002,An,176900987.0,E
+Spain,Poultry Birds,2003,An,175257399.0,E
+Spain,Poultry Birds,2004,An,175046722.0,E
+Spain,Poultry Birds,2005,An,175026125.0,E
+Spain,Poultry Birds,2006,An,175286552.0,E
+Spain,Poultry Birds,2007,An,175815747.0,E
+Spain,Poultry Birds,2008,An,176401797.0,E
+Spain,Poultry Birds,2009,An,181617498.0,E
+Spain,Poultry Birds,2010,An,183454672.0,E
+Spain,Poultry Birds,2011,An,184068839.0,E
+Spain,Poultry Birds,2012,An,186803333.0,E
+Spain,Poultry Birds,2013,An,189521000.0,E
+Spain,Poultry Birds,2014,An,190130399.0,E
+Spain,Poultry Birds,2015,An,191988857.0,E
+Spain,Poultry Birds,2016,An,190752000.0,E
+Spain,Poultry Birds,2017,An,196546750.0,E
+Spain,Poultry Birds,2018,An,199130147.0,E
+Spain,Poultry Birds,2019,An,200697874.0,E
+Spain,Poultry Birds,2020,An,202967340.0,E
+Spain,Poultry Birds,2021,An,203026414.0,E
+Spain,Poultry Birds,2022,An,203988534.0,E
+Spain,Poultry Birds,2023,An,207534187.0,E
+Spain,Sheep and Goats,2001,An,27275659.0,A
+Spain,Sheep and Goats,2002,An,26859888.0,A
+Spain,Sheep and Goats,2003,An,26649752.0,A
+Spain,Sheep and Goats,2004,An,25742889.0,A
+Spain,Sheep and Goats,2005,An,25654174.0,A
+Spain,Sheep and Goats,2006,An,25408357.0,A
+Spain,Sheep and Goats,2007,An,25085830.0,A
+Spain,Sheep and Goats,2008,An,22911600.0,A
+Spain,Sheep and Goats,2009,An,22651982.0,A
+Spain,Sheep and Goats,2010,An,21455379.0,A
+Spain,Sheep and Goats,2011,An,19695598.0,A
+Spain,Sheep and Goats,2012,An,18976710.0,A
+Spain,Sheep and Goats,2013,An,18728580.0,A
+Spain,Sheep and Goats,2014,An,18136050.0,A
+Spain,Sheep and Goats,2015,An,19532538.0,A
+Spain,Sheep and Goats,2016,An,19050927.0,A
+Spain,Sheep and Goats,2017,An,19022837.0,A
+Spain,Sheep and Goats,2018,An,18617320.0,A
+Spain,Sheep and Goats,2019,An,18137730.0,A
+Spain,Sheep and Goats,2020,An,18090260.0,A
+Spain,Sheep and Goats,2021,An,17671110.0,A
+Spain,Sheep and Goats,2022,An,16916040.0,A
+Spain,Sheep and Goats,2023,An,15890030.0,A
+Spain,Swine,2001,An,22149308.0,E
+Spain,Swine,2002,An,23518040.0,E
+Spain,Swine,2003,An,24055676.0,E
+Spain,Swine,2004,An,24894956.0,E
+Spain,Swine,2005,An,24884022.0,E
+Spain,Swine,2006,An,26218706.0,E
+Spain,Swine,2007,An,26061232.0,E
+Spain,Swine,2008,An,26025672.0,E
+Spain,Swine,2009,An,26289600.0,E
+Spain,Swine,2010,An,25704040.0,E
+Spain,Swine,2011,An,25634900.0,E
+Spain,Swine,2012,An,25250400.0,E
+Spain,Swine,2013,An,25494720.0,E
+Spain,Swine,2014,An,26567600.0,E
+Spain,Swine,2015,An,28367335.0,E
+Spain,Swine,2016,An,29231595.0,E
+Spain,Swine,2017,An,29971357.0,E
+Spain,Swine,2018,An,30804100.0,E
+Spain,Swine,2019,An,31246040.0,E
+Spain,Swine,2020,An,32796070.0,E
+Spain,Swine,2021,An,34454090.0,E
+Spain,Swine,2022,An,34073380.0,E
+Spain,Swine,2023,An,33803040.0,E
